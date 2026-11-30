@@ -18,17 +18,6 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Software-Engineer_R0254393",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
-    "id": 571387,
-    "company": "Archer",
-    "role": "Software Engineer I-Java/Springboot/SQL (Commercial & Investment Bank - Post-Trade Technology)",
-    "location": "Newark, Delaware, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-engineer-i-java-springboot-sql-commercial-investment-bank-post-trade-technology-at-archer-4495085178",
     "age": "3d",
     "is_internship": false
   },
@@ -40,7 +29,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.adzuna.com/details/5980746765",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -51,7 +40,18 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-spring-grove--techmap_us_eofd.fa.us6_797291",
-    "age": "3d",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 571387,
+    "company": "Archer",
+    "role": "Software Engineer I-Java/Springboot/SQL (Commercial & Investment Bank - Post-Trade Technology)",
+    "location": "Newark, Delaware, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/software-engineer-i-java-springboot-sql-commercial-investment-bank-post-trade-technology-at-archer-4495085178",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -88,8 +88,8 @@
     "is_internship": false
   },
   {
-    "id": 566110,
-    "company": "Sony Interactive Entertainment",
+    "id": 565993,
+    "company": "PlayStation",
     "role": "Software Engineer II",
     "location": "United States, San Mateo, CA",
     "source": "Greenhouse",
@@ -99,8 +99,8 @@
     "is_internship": false
   },
   {
-    "id": 565993,
-    "company": "PlayStation",
+    "id": 566110,
+    "company": "Sony Interactive Entertainment",
     "role": "Software Engineer II",
     "location": "United States, San Mateo, CA",
     "source": "Greenhouse",
@@ -128,7 +128,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.jobilize.com/job/us-nj-lakewood-junior-software-engineer-git-data-scientist-remote",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -172,18 +172,18 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969-manufacturing-software-engineer-intern",
-    "age": "5d",
+    "age": "6d",
     "is_internship": true
   },
   {
-    "id": 572540,
-    "company": "Nightwing Intelligence Solutions",
-    "role": "Software Engineer (Auto Tester)",
-    "location": "Sterling, VA",
+    "id": 567098,
+    "company": "Chickasaw Nation Industries",
+    "role": "QlikSense Software Developer",
+    "location": "Silver Spring, MD",
     "source": "Workday",
     "status": "not_applied",
-    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer--Auto-Tester-_JR102286",
-    "age": "5d",
+    "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/QlikSense-Software-Developer_R9809",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -194,7 +194,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.indeed.com/viewjob?jk=f469bba1946c05a9",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -205,18 +205,18 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
-    "id": 567098,
-    "company": "Chickasaw Nation Industries",
-    "role": "QlikSense Software Developer",
-    "location": "Silver Spring, MD",
+    "id": 572540,
+    "company": "Nightwing Intelligence Solutions",
+    "role": "Software Engineer (Auto Tester)",
+    "location": "Sterling, VA",
     "source": "Workday",
     "status": "not_applied",
-    "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/QlikSense-Software-Developer_R9809",
-    "age": "5d",
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer--Auto-Tester-_JR102286",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -227,7 +227,7 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/Software-Test-Engineer_R9808-1",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -315,61 +315,6 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/base-power/578a5f17-ce99-4897-ae6c-9491163e759f",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 571389,
-    "company": "Valco Melton",
-    "role": "Junior IT Software Engineer",
-    "location": "Cincinnati, Ohio, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-it-software-engineer-at-valco-melton-4483674950",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 571385,
-    "company": "Freewheel",
-    "role": "AWS Cloud Infra SRE - (Reston, VA Hybrid) - FreeWheel",
-    "location": "Reston, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jobs.comcast.com/job/reston/aws-cloud-infra-sre-reston-va-hybrid-freewheel/45483/96871287424",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 566209,
-    "company": "TalentOla",
-    "role": "Junior Full Stack Engineer",
-    "location": "Hercules, California, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-full-stack-engineer-at-talentola-4494070788?position=18&pageNum=0&refId=Il3nS9hvHTCOOek1X08dgw%3D%3D&trackingId=dYPk2HcknxH8IyeyjTvCUg%3D%3D",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 566217,
-    "company": "Valco Melton",
-    "role": "Junior IT Software Engineer",
-    "location": "Cincinnati, Ohio, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-it-software-engineer-at-valco-melton-4483674950",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 562609,
-    "company": "Amazon",
-    "role": "Software Development Engineer - Data",
-    "location": "Newark, New Jersey, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10611635/apply",
     "age": "6d",
     "is_internship": false
   }
