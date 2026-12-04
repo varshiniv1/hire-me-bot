@@ -66,8 +66,8 @@
     "is_internship": false
   },
   {
-    "id": 577074,
-    "company": "PlayStation",
+    "id": 577188,
+    "company": "Sony Interactive Entertainment",
     "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
     "location": "United States, San Diego, CA",
     "source": "Greenhouse",
@@ -77,8 +77,8 @@
     "is_internship": false
   },
   {
-    "id": 577188,
-    "company": "Sony Interactive Entertainment",
+    "id": 577074,
+    "company": "PlayStation",
     "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
     "location": "United States, San Diego, CA",
     "source": "Greenhouse",
@@ -286,6 +286,17 @@
     "is_internship": false
   },
   {
+    "id": 575818,
+    "company": "Shaw's",
+    "role": "Front End Entry Level",
+    "location": "Conway, New Hampshire, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.glassdoor.com/job-listing/jv?jl=1010341411487",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
     "id": 575157,
     "company": "Astemo",
     "role": "Production Engineer",
@@ -295,17 +306,6 @@
     "url": "https://astemo.wd102.myworkdayjobs.com/Global_Career_Site/job/Berea-Kentucky-United-States/Production-Engineer_J0052521",
     "age": "3d",
     "is_internship": false
-  },
-  {
-    "id": 575825,
-    "company": "RaceTrac",
-    "role": "Software Development Intern",
-    "location": "Atlanta, Georgia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-development-intern-at-racetrac-4494814415",
-    "age": "3d",
-    "is_internship": true
   },
   {
     "id": 575822,
@@ -319,15 +319,15 @@
     "is_internship": false
   },
   {
-    "id": 575818,
-    "company": "Shaw's",
-    "role": "Front End Entry Level",
-    "location": "Conway, New Hampshire, USA",
+    "id": 575825,
+    "company": "RaceTrac",
+    "role": "Software Development Intern",
+    "location": "Atlanta, Georgia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.glassdoor.com/job-listing/jv?jl=1010341411487",
+    "url": "https://www.linkedin.com/jobs/view/software-development-intern-at-racetrac-4494814415",
     "age": "3d",
-    "is_internship": false
+    "is_internship": true
   },
   {
     "id": 574948,
@@ -429,6 +429,17 @@
     "is_internship": false
   },
   {
+    "id": 575820,
+    "company": "David Sung Lee Corporation",
+    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
+    "location": "Hoffman Estates, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
     "id": 574439,
     "company": "Amazon",
     "role": "Software Development Engineer, AWS Identity",
@@ -440,13 +451,13 @@
     "is_internship": false
   },
   {
-    "id": 575820,
-    "company": "David Sung Lee Corporation",
-    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
-    "location": "Hoffman Estates, Illinois, USA",
-    "source": "JSearch",
+    "id": 578684,
+    "company": "The Hartford",
+    "role": "Full Stack .NET Developer (Hybrid)",
+    "location": "Hartford, CT",
+    "source": "Workday",
     "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
+    "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Full-Stack-NET-Developer--Hybrid-_R2627953",
     "age": "4d",
     "is_internship": false
   },
@@ -473,13 +484,13 @@
     "is_internship": false
   },
   {
-    "id": 577985,
-    "company": "Walmart",
-    "role": "(USA) Front End Coach",
-    "location": "(USA) PA NORRISTOWN 03475 WM SUPERCENTER",
-    "source": "Workday",
+    "id": 575819,
+    "company": "Safeway",
+    "role": "Front End Entry Level",
+    "location": "Healdsburg, California, USA",
+    "source": "JSearch",
     "status": "not_applied",
-    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-NORRISTOWN-03475-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2717233",
+    "url": "https://www.indeed.com/viewjob?jk=c5998ad88edb5a3a",
     "age": "6d",
     "is_internship": false
   },
@@ -495,13 +506,13 @@
     "is_internship": false
   },
   {
-    "id": 575819,
-    "company": "Safeway",
-    "role": "Front End Entry Level",
-    "location": "Healdsburg, California, USA",
-    "source": "JSearch",
+    "id": 577985,
+    "company": "Walmart",
+    "role": "(USA) Front End Coach",
+    "location": "(USA) PA NORRISTOWN 03475 WM SUPERCENTER",
+    "source": "Workday",
     "status": "not_applied",
-    "url": "https://www.indeed.com/viewjob?jk=c5998ad88edb5a3a",
+    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-NORRISTOWN-03475-WM-SUPERCENTER/XMLNAME--USA--Front-End-Coach_R-2717233",
     "age": "6d",
     "is_internship": false
   }

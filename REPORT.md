@@ -1,6 +1,6 @@
 # Job Postings Report
 
-48 postings from the last 6 days.
+49 postings from the last 6 days.
 
 ## Internships (5)
 
@@ -12,7 +12,7 @@
 | RaceTrac | Software Development Intern | Atlanta, Georgia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-racetrac-4494814415) | 3d |
 | Solidigm | AI Software Engineer Intern | San Jose, CA, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern) | 3d |
 
-## Full-Time (43)
+## Full-Time (44)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -54,8 +54,9 @@
 | Axon | Technical Software Support Engineer II | Arizona, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/axon/jobs/7996270003) | 3d |
 | Axon | Technical Software Support Engineer I | Scottsdale, Arizona, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/axon/jobs/7822062003) | 3d |
 | RF-SMART | Software Developer | Jacksonville, Florida, United States | Greenhouse | applied | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5491496008) | 3d |
-| Amazon | Software Development Engineer, AWS Identity | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10610531/apply) | 4d |
+| The Hartford | Full Stack .NET Developer (Hybrid) | Hartford, CT | Workday | not_applied | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Full-Stack-NET-Developer--Hybrid-_R2627953) | 4d |
 | David Sung Lee Corporation | Web Developer or Front End Developer (HTML / CSS / Javascript) | Hoffman Estates, Illinois, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7) | 4d |
+| Amazon | Software Development Engineer, AWS Identity | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10610531/apply) | 4d |
 | AbbVie | Site Reliability Engineer | Houston, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017120936-site-reliability-engineer) | 4d |
 | Albertsons International | Front End Entry Level | Richmond, Virginia, USA | JSearch | not_applied | [Apply](https://lucohire.com/jobs/front-end-entry-level-arlington-537506) | 5d |
 | Task Force Talent | Software Engineers (All Levels) | Tysons, Virginia, USA | JSearch | applied | [Apply](https://www.linkedin.com/jobs/view/software-engineers-all-levels-at-task-force-talent-4495616548) | 5d |
