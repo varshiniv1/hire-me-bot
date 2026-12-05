@@ -1,18 +1,18 @@
 # Job Postings Report
 
-53 postings from the last 6 days.
+55 postings from the last 6 days.
 
 ## Internships (5)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
-| Veolia | Manufacturing Software Engineer Intern | Boulder, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229-manufacturing-software-engineer-intern) | 0d |
+| Veolia | Manufacturing Software Engineer Intern | Boulder, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229-manufacturing-software-engineer-intern) | 1d |
 | Solidigm | AI Software Engineer Intern | Longmont, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern) | 1d |
-| Moloco | Software Engineer Intern (2027 Summer U.S.)    | Menlo Park, California, United States; Seattle, Washington, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) | 2d |
+| Moloco | Software Engineer Intern (2027 Summer U.S.)    | Menlo Park, California, United States; Seattle, Washington, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) | 3d |
 | RaceTrac | Software Development Intern | Atlanta, Georgia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-racetrac-4494814415) | 4d |
 | Solidigm | AI Software Engineer Intern | San Jose, CA, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern) | 4d |
 
-## Full-Time (48)
+## Full-Time (50)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -21,11 +21,13 @@
 | Anthropic | Frontend Chip Design Engineer | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5500970008) | 0d |
 | Affirm | Software Engineer I, Backend | Remote US | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | 0d |
 | Woven | Fullstack Software Engineer - Data Analytics | Ann Arbor, MI | Lever | not_applied | [Apply](https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f) | 0d |
-| Lucid Motors | Software Support Engineer | Newark, CA | Greenhouse | not_applied | [Apply](https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007) | 0d |
+| Lucid Motors | Software Support Engineer | Newark, CA | Greenhouse | not_applied | [Apply](https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007) | 1d |
 | Amazon | Software Development Engineer, AWS Neuron Graph Compiler | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10621439/apply) | 1d |
+| Hewlett Packard (HP) | Vice President Software Engineering | Austin, Texas, United States of America | Workday | not_applied | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Austin-Texas-United-States-of-America/VP-Software-Engineering_3170997-1) | 1d |
 | Relativity Space | Software Engineer I | Long Beach, California, United States | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002) | 1d |
 | PointClickCare | (US) Software Implementation Consultant - Clinical & Pharmacy | Remote, USA | Lever | not_applied | [Apply](https://jobs.lever.co/pointclickcare/e10e4d88-3bd6-4200-8052-bb330da3e466) | 1d |
 | Minitab | Software Quality Engineer | State College, Pennsylvania, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8031354003) | 1d |
+| FedEx Freight | Full Stack Developer I | FXF-US/USA/FXFGO/Corporate Headquarters | Workday | not_applied | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650) | 2d |
 | Sony Interactive Entertainment | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) | 2d |
 | PlayStation | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) | 2d |
 | Sony Interactive Entertainment | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, Austin, TX | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004) | 2d |
@@ -36,7 +38,7 @@
 | Robinhood | Software Engineer, Agentic Trading | Menlo Park, CA; New York, NY | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591) | 2d |
 | Kairos Power | Software Engineer, Modeling and Simulation | Alameda, CA or Remote | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6240950004) | 2d |
 | Pattern | Software Engineer | Lehi, UT, US | Lever | not_applied | [Apply](https://jobs.lever.co/pattern/d279e13a-8afd-4a49-a865-62d729a85f78) | 2d |
-| Affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | 2d |
+| Affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | 3d |
 | IMC Trading | 2027 Launchpad Software Engineer Program | Chicago, United States | Greenhouse | not_applied | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | 3d |
 | IMC | 2027 Launchpad Software Engineer Program | Chicago, United States | Greenhouse | not_applied | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | 3d |
 | Atoms | Backend Engineer | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8967463002) | 3d |
@@ -59,7 +61,7 @@
 | Woven | Software Engineer, Automated Driving Vehicle Platform | Ann Arbor, MI | Lever | not_applied | [Apply](https://jobs.lever.co/woven-by-toyota/10029111-229b-442d-973c-7cc762d2ff7b) | 4d |
 | Axon | Technical Software Support Engineer II | Arizona, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/axon/jobs/7996270003) | 4d |
 | Axon | Technical Software Support Engineer I | Scottsdale, Arizona, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/axon/jobs/7822062003) | 4d |
-| RF-SMART | Software Developer | Jacksonville, Florida, United States | Greenhouse | applied | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5491496008) | 4d |
+| RF-SMART | Software Developer | Jacksonville, Florida, United States | Greenhouse | applied | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5491496008) | 5d |
 | David Sung Lee Corporation | Web Developer or Front End Developer (HTML / CSS / Javascript) | Hoffman Estates, Illinois, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7) | 5d |
 | The Hartford | Full Stack .NET Developer (Hybrid) | Hartford, CT | Workday | not_applied | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Full-Stack-NET-Developer--Hybrid-_R2627953) | 5d |
 | Amazon | Software Development Engineer, AWS Identity | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10610531/apply) | 5d |
