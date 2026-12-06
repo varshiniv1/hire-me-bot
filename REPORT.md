@@ -1,6 +1,6 @@
 # Job Postings Report
 
-51 postings from the last 6 days.
+50 postings from the last 6 days.
 
 ## Internships (5)
 
@@ -12,7 +12,7 @@
 | RaceTrac | Software Development Intern | Atlanta, Georgia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/software-development-intern-at-racetrac-4494814415) | 5d |
 | Solidigm | AI Software Engineer Intern | San Jose, CA, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern) | 5d |
 
-## Full-Time (46)
+## Full-Time (45)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -39,16 +39,16 @@
 | Kairos Power | Software Engineer, Modeling and Simulation | Alameda, CA or Remote | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6240950004) | 3d |
 | Pattern | Software Engineer | Lehi, UT, US | Lever | not_applied | [Apply](https://jobs.lever.co/pattern/d279e13a-8afd-4a49-a865-62d729a85f78) | 3d |
 | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Remote US | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | 4d |
-| IMC Trading | 2027 Launchpad Software Engineer Program | Chicago, United States | Greenhouse | not_applied | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | 4d |
 | IMC | 2027 Launchpad Software Engineer Program | Chicago, United States | Greenhouse | not_applied | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | 4d |
+| IMC Trading | 2027 Launchpad Software Engineer Program | Chicago, United States | Greenhouse | not_applied | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | 4d |
 | Atoms | Backend Engineer | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8967463002) | 4d |
 | Makpar | Front End Developer | Remote, US-Based | Lever | not_applied | [Apply](https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc) | 4d |
 | Topsort | Software Engineer - Integrations | San Francisco, California, United States; Somerville, Massachusetts, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/topsort/jobs/5497946008) | 4d |
 | Topsort | Software Engineer - Integrations | Somerville, Massachusetts, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/topsort/jobs/5497900008) | 4d |
 | Planet Technologies | Software Quality Assurance Engineer | Eastern US - Remote | Lever | not_applied | [Apply](https://jobs.lever.co/planettechnologies/12f46fd8-1a1b-430e-9499-5ee1b9f61a44) | 4d |
 | Genesis AI | Software Engineer, Core Infrastructure and Operations Platform | San Carlos, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4) | 4d |
-| Reqroute, Inc | SRE DevOps Engineer_(W2 Only) | Jersey City, New Jersey, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/sre-devops-engineer-w2-only-at-reqroute-inc-4494811987) | 5d |
 | Shaw's | Front End Entry Level | Conway, New Hampshire, USA | JSearch | not_applied | [Apply](https://www.glassdoor.com/job-listing/jv?jl=1010341411487) | 5d |
+| Reqroute, Inc | SRE DevOps Engineer_(W2 Only) | Jersey City, New Jersey, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/sre-devops-engineer-w2-only-at-reqroute-inc-4494811987) | 5d |
 | Astemo | Production Engineer | Berea, Kentucky, United States | Workday | not_applied | [Apply](https://astemo.wd102.myworkdayjobs.com/Global_Career_Site/job/Berea-Kentucky-United-States/Production-Engineer_J0052521) | 5d |
 | Skild AI | Robotics Software Engineer | San Mateo, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008) | 5d |
 | Woongjin | GEN AI Software Engineer | Plano, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/WJCompany/744000164416449-gen-ai-software-engineer) | 5d |
@@ -61,5 +61,4 @@
 | Woven | Software Engineer, Automated Driving Vehicle Platform | Ann Arbor, MI | Lever | not_applied | [Apply](https://jobs.lever.co/woven-by-toyota/10029111-229b-442d-973c-7cc762d2ff7b) | 5d |
 | Axon | Technical Software Support Engineer II | Arizona, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/axon/jobs/7996270003) | 5d |
 | Axon | Technical Software Support Engineer I | Scottsdale, Arizona, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/axon/jobs/7822062003) | 5d |
-| RF-SMART | Software Developer | Jacksonville, Florida, United States | Greenhouse | applied | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5491496008) | 5d |
 
