@@ -107,6 +107,9 @@
 - name: Abacus Insights
   source: greenhouse
   token: abacusinsights
+- name: Abaka AI
+  source: ashby
+  token: abaka.ai
 - name: ABB
   source: workday
   token: abb/wd3/external_career_page
@@ -404,6 +407,9 @@
 - name: AiPrise
   source: ashby
   token: aiprise
+- name: Air
+  source: greenhouse
+  token: air
 - name: Air Liquide
   source: workday
   token: airliquidehr/wd3/AirLiquideExternalCareer
@@ -647,6 +653,9 @@
 - name: Ambi Robotics
   source: lever
   token: ambirobotics
+- name: Ambiq
+  source: greenhouse
+  token: ambiqmicroinc
 - name: Ambral
   source: ashby
   token: ambral
@@ -1376,6 +1385,9 @@
 - name: Availity
   source: workday
   token: availity/wd1/availity_careers_us
+- name: Avanade
+  source: workday
+  token: accenture/wd103/AvanadeCareers
 - name: Avante
   source: greenhouse
   token: avante
@@ -1457,6 +1469,9 @@
 - name: Axon
   source: greenhouse
   token: axon
+- name: Axon
+  source: greenhouse
+  token: axontalentcommunity
 - name: Axos Bank
   source: workday
   token: axos/wd5/Axos
@@ -1619,6 +1634,9 @@
 - name: Beacon Software
   source: ashby
   token: beaconsoftware
+- name: Beamery
+  source: ashby
+  token: beamery
 - name: Beauhurst
   source: greenhouse
   token: beauhurst
@@ -1793,6 +1811,9 @@
 - name: BlackSky
   source: greenhouse
   token: blacksky
+- name: Blacksmith
+  source: ashby
+  token: Blacksmith
 - name: Blackstone
   source: workday
   token: blackstone/wd1/bx_external_site
@@ -1841,6 +1862,9 @@
 - name: Bloom Energy
   source: workday
   token: bloomenergy/wd1/bloomenergycareers
+- name: Bloom Nutrition
+  source: workday
+  token: nutrabolt/wd108/BloomNu_Careers
 - name: Bloomberg Industry Group
   source: workday
   token: bloomberg/wd1/Bloombergindustrygroup_External_Career_Site
@@ -2147,6 +2171,9 @@
 - name: Brown University Health
   source: workday
   token: brownhealth/wd12/External_Careers
+- name: Bruce Power
+  source: workday
+  token: brucepower/wd3/BrucePower
 - name: Brunswick
   source: workday
   token: brunswick/wd1/en-US
@@ -2678,6 +2705,9 @@
 - name: Chipotle Mexican Grill
   source: workday
   token: chipotle/wd5/ChipotleCareers
+- name: CHIRP Robotics
+  source: lever
+  token: chirprobotics
 - name: Choice Hotels
   source: workday
   token: choicehotels/wd5/External
@@ -2942,9 +2972,15 @@
 - name: CoBot
   source: ashby
   token: cobot
+- name: Coco Robotics
+  source: ashby
+  token: cocodelivery
 - name: Codal
   source: greenhouse
   token: codalinc
+- name: Code Metal
+  source: ashby
+  token: code-metal
 - name: Codeage
   source: smartrecruiters
   token: Codeage
@@ -3032,6 +3068,9 @@
 - name: Colorado School of Mines
   source: workday
   token: mines/wd1/mines_careers
+- name: Colorado State University
+  source: workday
+  token: csusystem/wd12/fortcollins_careers
 - name: Columbia Sportswear Company
   source: workday
   token: columbiasportswearcompany/wd5/en-US
@@ -3686,6 +3725,9 @@
 - name: Dialpad
   source: greenhouse
   token: dialpad
+- name: Diamond Foundry
+  source: lever
+  token: diamondfoundry
 - name: Diamondback Energy
   source: workday
   token: diamondbackenergy/wd12/DBE
@@ -3926,6 +3968,9 @@
 - name: DXC Technology
   source: workday
   token: dxctechnology/wd1/dxcjobs
+- name: Dymon Asia Capital
+  source: greenhouse
+  token: dymonasiacapitalsingaporepteltd
 - name: Dyna Robotics
   source: ashby
   token: dyna-robotics
@@ -4169,6 +4214,9 @@
 - name: EnergyHub
   source: greenhouse
   token: energyhub
+- name: Engelhart
+  source: greenhouse
+  token: engelhart
 - name: Engine
   source: greenhouse
   token: engine
@@ -4397,6 +4445,9 @@
 - name: Eversource Energy
   source: workday
   token: eversource/wd1/ExternalSite
+- name: Evio
+  source: greenhouse
+  token: evio
 - name: Evolent
   source: workday
   token: evolent/wd1/External
@@ -5015,6 +5066,9 @@
 - name: Fullsteam
   source: workday
   token: fullsteam/wd1/external
+- name: FullStory
+  source: ashby
+  token: fullstory
 - name: Fundamental Research Labs
   source: ashby
   token: fundamentalresearchlabs
@@ -5453,6 +5507,9 @@
 - name: Grammarly
   source: greenhouse
   token: grammarly
+- name: Grand Canyon Education
+  source: workday
+  token: gcu/wd1/GCEC
 - name: Grand Canyon University
   source: workday
   token: gcu/wd1/GCU
@@ -5534,6 +5591,9 @@
 - name: Groma
   source: greenhouse
   token: groma
+- name: Groundswell
+  source: workday
+  token: groundswell/wd12/groundswell
 - name: Group 1001
   source: workday
   token: group1001wd/wd5/careers
@@ -6698,6 +6758,9 @@
 - name: Jonas Software
   source: workday
   token: talentmanagementsolution/wd3/JonasSoftwareCanada
+- name: Jonas Software
+  source: workday
+  token: talentmanagementsolution/wd3/JonasSoftwareUSA
 - name: Jones Lang LaSalle (JLL)
   source: workday
   token: jll/wd1/jllcareers
@@ -6851,6 +6914,9 @@
 - name: KIKOFF Leagues
   source: ashby
   token: kikoff
+- name: Kin Insurance
+  source: ashby
+  token: kin
 - name: Kinetic Systems
   source: ashby
   token: kineticsystems
@@ -6908,6 +6974,9 @@
 - name: Kled AI
   source: ashby
   token: kled-ai
+- name: Klick
+  source: smartrecruiters
+  token: Klick1
 - name: Klue
   source: ashby
   token: klue
@@ -7049,6 +7118,9 @@
 - name: Landscape Forms
   source: greenhouse
   token: landscapeforms
+- name: Langan Engineering & Environmental Services
+  source: greenhouse
+  token: langanengineeringandenvironmentalservicesllc
 - name: Larian Studios
   source: lever
   token: larian
@@ -8303,6 +8375,9 @@
 - name: MUBI
   source: ashby
   token: MUBI
+- name: Mubit
+  source: ashby
+  token: mubit
 - name: Mudflap
   source: ashby
   token: mudflap
@@ -8942,6 +9017,9 @@
 - name: OLIX
   source: ashby
   token: olix
+- name: Ollama
+  source: ashby
+  token: ollama
 - name: Olo
   source: lever
   token: olo
@@ -9194,6 +9272,9 @@
 - name: Oura
   source: greenhouse
   token: oura
+- name: OUTFRONT Media
+  source: workday
+  token: outfrontmedia/wd1/outfrontmedia
 - name: Outmarket AI
   source: ashby
   token: outmarket
@@ -9269,6 +9350,9 @@
 - name: PanAgora
   source: workday
   token: empower/wd12/PanAgora
+- name: Panduit
+  source: workday
+  token: panduit/wd1/international
 - name: Panera Bread
   source: workday
   token: panerabread/wd5/panera_careers
@@ -9353,6 +9437,9 @@
 - name: PatientPoint
   source: greenhouse
   token: patientpoint
+- name: PatientPoint
+  source: greenhouse
+  token: patientpointinviteonly
 - name: Patreon
   source: ashby
   token: patreon
@@ -9545,6 +9632,9 @@
 - name: PhysicsX
   source: greenhouse
   token: physicsx
+- name: PhysicsX
+  source: greenhouse
+  token: earlycareers-px
 - name: Piaggio Fast Forward
   source: greenhouse
   token: piaggiofastforward
@@ -9689,6 +9779,9 @@
 - name: Podium
   source: greenhouse
   token: podium81
+- name: Podium Automation
+  source: ashby
+  token: podium-automation
 - name: POET
   source: workday
   token: poet/wd1/POET
@@ -10133,6 +10226,9 @@
 - name: Radix Trading
   source: greenhouse
   token: radixuniversity
+- name: Rady Children's Health
+  source: workday
+  token: rch/wd108/Careers
 - name: Rain
   source: ashby
   token: rain
@@ -10382,6 +10478,9 @@
 - name: Republic Services
   source: workday
   token: republic/wd5/Republic
+- name: Rescale
+  source: ashby
+  token: rescale
 - name: Research Innovations
   source: lever
   token: researchinnovations.com
@@ -11072,6 +11171,9 @@
 - name: Shield AI
   source: lever
   token: shieldai
+- name: Shield AI
+  source: ashby
+  token: shield
 - name: Shields Health Solutions
   source: greenhouse
   token: shieldshealthsolutions
@@ -11294,6 +11396,9 @@
 - name: Slingshot AI
   source: ashby
   token: slingshotai
+- name: SLR Consulting
+  source: workday
+  token: slrconsulting/wd103/SLRCareers
 - name: Smarkets
   source: ashby
   token: smarkets
@@ -11387,6 +11492,9 @@
 - name: SOMFY Group
   source: smartrecruiters
   token: somfygroup
+- name: Somnigroup
+  source: workday
+  token: tempurpedic/wd108/Tempur-Sealy-Careers
 - name: Sompo International Holdings
   source: workday
   token: endurance/wd103/SompoInternational
@@ -11396,6 +11504,9 @@
 - name: Sonatus
   source: greenhouse
   token: sonatus
+- name: Sonatype
+  source: lever
+  token: sonatype
 - name: Sono Bello
   source: greenhouse
   token: sonobello
@@ -11471,6 +11582,9 @@
 - name: Spacial AI
   source: ashby
   token: spacial
+- name: Spade
+  source: ashby
+  token: spade
 - name: SPAICE Technology
   source: ashby
   token: spaice-tech
@@ -11513,6 +11627,9 @@
 - name: Speechmatics
   source: greenhouse
   token: speechmatics
+- name: Speechmatics
+  source: ashby
+  token: speechmatics
 - name: Spellman High Voltage Electronics
   source: workday
   token: spellmanhv/wd1/SpellmanHVCareers
@@ -11522,6 +11639,9 @@
 - name: Spin Master Corp.
   source: workday
   token: spinmaster/wd3/SpinMaster_Careers
+- name: SPLC
+  source: greenhouse
+  token: southernpovertylawcenter
 - name: Sporting Kansas City
   source: workday
   token: osv-tifec/wd5/SportingKC
@@ -11639,6 +11759,9 @@
 - name: StarCompliance
   source: lever
   token: starcompliance
+- name: Starfish Space
+  source: ashby
+  token: starfish-space-inc
 - name: Starpath Robotics
   source: ashby
   token: starpath.space
@@ -11768,9 +11891,15 @@
 - name: Subsplash
   source: greenhouse
   token: subsplash
+- name: Substrate Bio
+  source: ashby
+  token: ai-bio
 - name: Subtotal
   source: ashby
   token: subtotal
+- name: Success Academy Charter School
+  source: greenhouse
+  token: successacademycharterschool
 - name: SuccessKPI
   source: greenhouse
   token: successkpiinc
@@ -11840,6 +11969,9 @@
 - name: Sycamore
   source: ashby
   token: sycamore
+- name: Sygaldry Technologies
+  source: ashby
+  token: sygaldry-technologies
 - name: Sylvera
   source: ashby
   token: sylvera
@@ -11912,6 +12044,9 @@
 - name: Tacit
   source: ashby
   token: tacit
+- name: Tactile Medical
+  source: greenhouse
+  token: tactilemedical
 - name: Tahoe Therapeutics
   source: lever
   token: tahoebio-ai
@@ -12083,6 +12218,9 @@
 - name: Tenon
   source: greenhouse
   token: tenon
+- name: Tensordyne
+  source: greenhouse
+  token: tensordyne
 - name: TensorWave
   source: ashby
   token: tensorwave
@@ -12104,6 +12242,9 @@
 - name: Terranova
   source: ashby
   token: terranova
+- name: TerraPower
+  source: greenhouse
+  token: terrapowerllc
 - name: Tessera Labs
   source: ashby
   token: tessera-labs
@@ -12173,6 +12314,9 @@
 - name: The Boeing Company
   source: workday
   token: boeing/wd1/EXTERNAL_CAREERS
+- name: The Boeing Company
+  source: workday
+  token: boeing/wd1/external_subsidiary
 - name: The Boyd Group
   source: workday
   token: boydgroup/wd1/boydcareers
@@ -12323,12 +12467,18 @@
 - name: Thinkingbox
   source: lever
   token: thinkingbox
+- name: Third Bridge Group
+  source: greenhouse
+  token: thirdbridge
 - name: Thomas & Hutton
   source: lever
   token: tandh
 - name: Thomson Reuters
   source: workday
   token: thomsonreuters/wd5/en-US
+- name: Thornton Tomasetti
+  source: workday
+  token: tt/wd503/thorntontomasetti
 - name: Thought Forge
   source: smartrecruiters
   token: ThoughtForge
@@ -12410,6 +12560,9 @@
 - name: Tokio Marine Kiln
   source: workday
   token: tokiomarinekiln/wd3/tmk_careers
+- name: Tokio Marine North America Services
+  source: workday
+  token: tmnas/wd5/externalcareerstmnas
 - name: Tokyo Electron
   source: workday
   token: tel/wd3/tel-careers
@@ -12707,6 +12860,9 @@
 - name: Twilio
   source: greenhouse
   token: twilio
+- name: Twin Labs
+  source: ashby
+  token: twin-so
 - name: Twist Bioscience
   source: greenhouse
   token: twistbioscience
@@ -13121,6 +13277,9 @@
 - name: Vera Institute of Justice
   source: greenhouse
   token: verainstituteofjustice
+- name: Veradigm
+  source: workday
+  token: veradigm/wd12/VR
 - name: Veralto
   source: workday
   token: veralto/wd1/hachjobs
@@ -13442,6 +13601,9 @@
 - name: Wayve
   source: greenhouse
   token: wayve
+- name: Wayve
+  source: ashby
+  token: wayve
 - name: Wealth.com
   source: ashby
   token: wealth-com
@@ -13622,6 +13784,9 @@
 - name: Withum
   source: greenhouse
   token: withumsmithbrown
+- name: Withum
+  source: workday
+  token: withum/wd108/CR_Career_Site
 - name: WME Group
   source: workday
   token: wmeimg/wd1/endeavor
@@ -13643,6 +13808,9 @@
 - name: Wood Mackenzie
   source: workday
   token: woodmac/wd3/woodmaccareers
+- name: Woods Hole Oceanographic Institution
+  source: workday
+  token: whoi/wd5/WHOI-External
 - name: Woodward Governor
   source: workday
   token: woodward/wd5/woodward
@@ -13922,3 +14090,6 @@
 - name: Zus Health
   source: ashby
   token: zus-health
+- name: Zynga
+  source: greenhouse
+  token: zyngaearlycareers
