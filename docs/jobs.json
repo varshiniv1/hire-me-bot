@@ -62,7 +62,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229-manufacturing-software-engineer-intern",
-    "age": "1d",
+    "age": "2d",
     "is_internship": true
   },
   {
@@ -73,7 +73,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -84,7 +84,7 @@
     "source": "amazon",
     "status": "not_applied",
     "url": "https://account.amazon.jobs/jobs/10621439/apply",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -95,7 +95,7 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Austin-Texas-United-States-of-America/VP-Software-Engineering_3170997-1",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -150,7 +150,7 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -271,7 +271,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -282,12 +282,12 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
-    "age": "3d",
+    "age": "4d",
     "is_internship": true
   },
   {
-    "id": 576131,
-    "company": "IMC Trading",
+    "id": 576129,
+    "company": "IMC",
     "role": "2027 Launchpad Software Engineer Program",
     "location": "Chicago, United States",
     "source": "Greenhouse",
@@ -297,8 +297,8 @@
     "is_internship": false
   },
   {
-    "id": 576129,
-    "company": "IMC",
+    "id": 576131,
+    "company": "IMC Trading",
     "role": "2027 Launchpad Software Engineer Program",
     "location": "Chicago, United States",
     "source": "Greenhouse",
@@ -381,7 +381,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/sre-devops-engineer-w2-only-at-reqroute-inc-4494811987",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -392,7 +392,7 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://astemo.wd102.myworkdayjobs.com/Global_Career_Site/job/Berea-Kentucky-United-States/Production-Engineer_J0052521",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -403,7 +403,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/software-development-intern-at-racetrac-4494814415",
-    "age": "4d",
+    "age": "5d",
     "is_internship": true
   },
   {
@@ -414,7 +414,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.glassdoor.com/job-listing/jv?jl=1010341411487",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -425,7 +425,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -517,17 +517,6 @@
     "is_internship": false
   },
   {
-    "id": 575820,
-    "company": "David Sung Lee Corporation",
-    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
-    "location": "Hoffman Estates, Illinois, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
     "id": 574439,
     "company": "Amazon",
     "role": "Software Development Engineer, AWS Identity",
@@ -535,7 +524,7 @@
     "source": "amazon",
     "status": "not_applied",
     "url": "https://account.amazon.jobs/jobs/10610531/apply",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -546,7 +535,18 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Full-Stack-NET-Developer--Hybrid-_R2627953",
-    "age": "5d",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 575820,
+    "company": "David Sung Lee Corporation",
+    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
+    "location": "Hoffman Estates, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -557,17 +557,6 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017120936-site-reliability-engineer",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 575816,
-    "company": "Albertsons International",
-    "role": "Front End Entry Level",
-    "location": "Richmond, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://lucohire.com/jobs/front-end-entry-level-arlington-537506",
     "age": "6d",
     "is_internship": false
   }
