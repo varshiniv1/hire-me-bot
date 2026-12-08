@@ -110,8 +110,8 @@
     "is_internship": false
   },
   {
-    "id": 584301,
-    "company": "NBCUniversal",
+    "id": 584107,
+    "company": "DreamWorks Animation",
     "role": "Site Reliability Engineer",
     "location": "New York, NEW YORK, us",
     "source": "SmartRecruiters",
@@ -121,8 +121,8 @@
     "is_internship": false
   },
   {
-    "id": 584107,
-    "company": "DreamWorks Animation",
+    "id": 584301,
+    "company": "NBCUniversal",
     "role": "Site Reliability Engineer",
     "location": "New York, NEW YORK, us",
     "source": "SmartRecruiters",
@@ -140,6 +140,39 @@
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer",
     "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 584637,
+    "company": "Safeway Technologies",
+    "role": "Front End Entry Level",
+    "location": "Hawaii, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://lucohire.com/jobs/front-end-entry-level-wailuku-646169",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 584639,
+    "company": "Apex Informatics",
+    "role": "Front End Developer",
+    "location": "Mountain View, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 584635,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Boston, Massachusetts, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4497533428",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -231,17 +264,6 @@
     "is_internship": false
   },
   {
-    "id": 578869,
-    "company": "Amazon",
-    "role": "Software Development Engineer, AWS Neuron Graph Compiler",
-    "location": "Cupertino, California, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10621439/apply",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
     "id": 579786,
     "company": "Hewlett Packard (HP)",
     "role": "Vice President Software Engineering",
@@ -249,6 +271,17 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Austin-Texas-United-States-of-America/VP-Software-Engineering_3170997-1",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 578869,
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Neuron Graph Compiler",
+    "location": "Cupertino, California, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10621439/apply",
     "age": "4d",
     "is_internship": false
   },
@@ -308,6 +341,28 @@
     "is_internship": false
   },
   {
+    "id": 584640,
+    "company": "BeaconFire Inc.",
+    "role": "Java Software Engineer",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/java-software-engineer-at-beaconfire-inc-4495427758",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 584638,
+    "company": "Safeway",
+    "role": "Front End Entry Level",
+    "location": "Hillsboro, Oregon, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.indeed.com/viewjob?jk=7190f60b6309cb64",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 579727,
     "company": "FedEx Freight",
     "role": "Full Stack Developer I",
@@ -315,17 +370,6 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 577074,
-    "company": "PlayStation",
-    "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
-    "location": "United States, San Diego, CA",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004",
     "age": "5d",
     "is_internship": false
   },
@@ -341,8 +385,19 @@
     "is_internship": false
   },
   {
-    "id": 577073,
+    "id": 577074,
     "company": "PlayStation",
+    "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
+    "location": "United States, San Diego, CA",
+    "source": "Greenhouse",
+    "status": "not_applied",
+    "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 577187,
+    "company": "Sony Interactive Entertainment",
     "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
     "location": "United States, Austin, TX",
     "source": "Greenhouse",
@@ -352,8 +407,8 @@
     "is_internship": false
   },
   {
-    "id": 577187,
-    "company": "Sony Interactive Entertainment",
+    "id": 577073,
+    "company": "PlayStation",
     "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
     "location": "United States, Austin, TX",
     "source": "Greenhouse",
@@ -447,8 +502,19 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
-    "age": "5d",
+    "age": "6d",
     "is_internship": true
+  },
+  {
+    "id": 584636,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Brownville, Maine, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-me--ceeb50fb-5a4b-4733-8906-8c5553183b21",
+    "age": "6d",
+    "is_internship": false
   },
   {
     "id": 576131,

@@ -1,8 +1,8 @@
 # Job Postings Report
 
-41 postings from the last 6 days.
+45 postings from the last 6 days.
 
-## Internships (6)
+## Internships (5)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -11,9 +11,8 @@
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229-manufacturing-software-engineer-intern) | 3d |
 | Solidigm | AI Software Engineer Intern | Longmont, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern) | 4d |
 | Sonatype | Software Engineer Intern - 2027 Summer | Atlanta, GA - Hybrid | Lever | not_applied | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) | 4d |
-| Moloco | Software Engineer Intern (2027 Summer U.S.)    | Menlo Park, California, United States; Seattle, Washington, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) | 5d |
 
-## Full-Time (35)
+## Full-Time (40)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -26,9 +25,12 @@
 | Duetti | Backend Engineer | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/duetti/b5b16ef5-5da0-4ff7-8336-3e74a35c25a9) | 0d |
 | NBCUniversal | Site Reliability Engineer | New York, NEW YORK, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000165801298-site-reliability-engineer) | 0d |
 | DreamWorks Animation | Site Reliability Engineer | New York, NEW YORK, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000165801298-site-reliability-engineer) | 0d |
-| NBCUniversal | Site Reliability Engineer | New York, NEW YORK, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000165798711-site-reliability-engineer) | 0d |
 | DreamWorks Animation | Site Reliability Engineer | New York, NEW YORK, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000165798711-site-reliability-engineer) | 0d |
+| NBCUniversal | Site Reliability Engineer | New York, NEW YORK, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000165798711-site-reliability-engineer) | 0d |
 | Interco | Junior Software Developer | St. Louis, MO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer) | 0d |
+| Safeway Technologies | Front End Entry Level | Hawaii, USA | JSearch | not_applied | [Apply](https://lucohire.com/jobs/front-end-entry-level-wailuku-646169) | 2d |
+| Apex Informatics | Front End Developer | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875) | 3d |
+| Emonics LLC | Backend Python Developer - Entry Level | Boston, Massachusetts, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4497533428) | 3d |
 | Twilio | Developer Software Engineer, P2 | Remote - US | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8266975) | 3d |
 | Bellese | Engineer II, Full Stack | United States | Lever | not_applied | [Apply](https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f) | 3d |
 | Anthropic | Frontend Chip Design Engineer | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5500970008) | 3d |
@@ -40,9 +42,11 @@
 | Relativity Space | Software Engineer I | Long Beach, California, United States | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002) | 4d |
 | PointClickCare | (US) Software Implementation Consultant - Clinical & Pharmacy | Remote, USA | Lever | not_applied | [Apply](https://jobs.lever.co/pointclickcare/e10e4d88-3bd6-4200-8052-bb330da3e466) | 4d |
 | Minitab | Software Quality Engineer | State College, Pennsylvania, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8031354003) | 4d |
+| BeaconFire Inc. | Java Software Engineer | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/java-software-engineer-at-beaconfire-inc-4495427758) | 5d |
 | FedEx Freight | Full Stack Developer I | FXF-US/USA/FXFGO/Corporate Headquarters | Workday | not_applied | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650) | 5d |
-| Sony Interactive Entertainment | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) | 5d |
+| Safeway | Front End Entry Level | Hillsboro, Oregon, USA | JSearch | not_applied | [Apply](https://www.indeed.com/viewjob?jk=7190f60b6309cb64) | 5d |
 | PlayStation | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) | 5d |
+| Sony Interactive Entertainment | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) | 5d |
 | Sony Interactive Entertainment | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, Austin, TX | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004) | 5d |
 | PlayStation | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, Austin, TX | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004) | 5d |
 | Redhorse | Front-End Developer | Alexandria, VA | Lever | not_applied | [Apply](https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d) | 5d |
