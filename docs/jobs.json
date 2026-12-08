@@ -1,5 +1,38 @@
 [
   {
+    "id": 584836,
+    "company": "Dyna Robotics",
+    "role": "Robotics Software Engineer, Onboard Runtime",
+    "location": "Redwood City, CA",
+    "source": "Ashby",
+    "status": "not_applied",
+    "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 584837,
+    "company": "Dyna Robotics",
+    "role": "Robotics Software Engineer, Robot API & SDK",
+    "location": "Redwood City, CA",
+    "source": "Ashby",
+    "status": "not_applied",
+    "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 585189,
+    "company": "REGENT",
+    "role": "Modeling & Simulation Engineer, Software & Integration",
+    "location": "North Kingstown, Rhode Island, USA",
+    "source": "Ashby",
+    "status": "not_applied",
+    "url": "https://jobs.ashbyhq.com/REGENT/fc1eb0e4-3206-4bf7-b850-ca25efcefc11",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
     "id": 584325,
     "company": "Planet",
     "role": "Software Engineer, Platform Operations (Kubernetes)",
@@ -249,7 +282,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229-manufacturing-software-engineer-intern",
-    "age": "3d",
+    "age": "4d",
     "is_internship": true
   },
   {
@@ -260,17 +293,6 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 579786,
-    "company": "Hewlett Packard (HP)",
-    "role": "Vice President Software Engineering",
-    "location": "Austin, Texas, United States of America",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Austin-Texas-United-States-of-America/VP-Software-Engineering_3170997-1",
     "age": "4d",
     "is_internship": false
   },
@@ -282,6 +304,17 @@
     "source": "amazon",
     "status": "not_applied",
     "url": "https://account.amazon.jobs/jobs/10621439/apply",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 579786,
+    "company": "Hewlett Packard (HP)",
+    "role": "Vice President Software Engineering",
+    "location": "Austin, Texas, United States of America",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Austin-Texas-United-States-of-America/VP-Software-Engineering_3170997-1",
     "age": "4d",
     "is_internship": false
   },
@@ -341,13 +374,13 @@
     "is_internship": false
   },
   {
-    "id": 584640,
-    "company": "BeaconFire Inc.",
-    "role": "Java Software Engineer",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
+    "id": 579727,
+    "company": "FedEx Freight",
+    "role": "Full Stack Developer I",
+    "location": "FXF-US/USA/FXFGO/Corporate Headquarters",
+    "source": "Workday",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/java-software-engineer-at-beaconfire-inc-4495427758",
+    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
     "age": "5d",
     "is_internship": false
   },
@@ -363,13 +396,13 @@
     "is_internship": false
   },
   {
-    "id": 579727,
-    "company": "FedEx Freight",
-    "role": "Full Stack Developer I",
-    "location": "FXF-US/USA/FXFGO/Corporate Headquarters",
-    "source": "Workday",
+    "id": 584640,
+    "company": "BeaconFire Inc.",
+    "role": "Java Software Engineer",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
     "status": "not_applied",
-    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
+    "url": "https://www.linkedin.com/jobs/view/java-software-engineer-at-beaconfire-inc-4495427758",
     "age": "5d",
     "is_internship": false
   },
@@ -491,7 +524,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -517,8 +550,8 @@
     "is_internship": false
   },
   {
-    "id": 576131,
-    "company": "IMC Trading",
+    "id": 576129,
+    "company": "IMC",
     "role": "2027 Launchpad Software Engineer Program",
     "location": "Chicago, United States",
     "source": "Greenhouse",
@@ -528,8 +561,8 @@
     "is_internship": false
   },
   {
-    "id": 576129,
-    "company": "IMC",
+    "id": 576131,
+    "company": "IMC Trading",
     "role": "2027 Launchpad Software Engineer Program",
     "location": "Chicago, United States",
     "source": "Greenhouse",
