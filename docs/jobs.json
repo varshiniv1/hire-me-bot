@@ -1,7 +1,18 @@
 [
   {
-    "id": 587294,
-    "company": "NBCUniversal",
+    "id": 587705,
+    "company": "Amazon",
+    "role": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+    "location": "North Reading, Massachusetts, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10625889/apply",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 587096,
+    "company": "DreamWorks Animation",
     "role": "Site Reliability Engineer",
     "location": "New York, NEW YORK, us",
     "source": "SmartRecruiters",
@@ -11,8 +22,8 @@
     "is_internship": false
   },
   {
-    "id": 587096,
-    "company": "DreamWorks Animation",
+    "id": 587294,
+    "company": "NBCUniversal",
     "role": "Site Reliability Engineer",
     "location": "New York, NEW YORK, us",
     "source": "SmartRecruiters",
@@ -84,7 +95,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/Talan/744000166235460-front-office-fx-rate-financial-software-engineer",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -95,7 +106,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -183,7 +194,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/Experian/744000166033199-software-engineer",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -194,7 +205,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -205,7 +216,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -216,7 +227,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -326,7 +337,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/duetti/b5b16ef5-5da0-4ff7-8336-3e74a35c25a9",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -337,7 +348,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165801298-site-reliability-engineer",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -348,7 +359,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165801298-site-reliability-engineer",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -359,7 +370,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165798711-site-reliability-engineer",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -370,7 +381,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165798711-site-reliability-engineer",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -381,7 +392,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -396,17 +407,6 @@
     "is_internship": false
   },
   {
-    "id": 584635,
-    "company": "Emonics LLC",
-    "role": "Backend Python Developer - Entry Level",
-    "location": "Boston, Massachusetts, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4497533428",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
     "id": 584639,
     "company": "Apex Informatics",
     "role": "Front End Developer",
@@ -414,6 +414,17 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 584635,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Boston, Massachusetts, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4497533428",
     "age": "5d",
     "is_internship": false
   },
@@ -480,7 +491,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -491,7 +502,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229-manufacturing-software-engineer-intern",
-    "age": "5d",
+    "age": "6d",
     "is_internship": true
   },
   {
@@ -502,7 +513,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -546,39 +557,6 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/pointclickcare/e10e4d88-3bd6-4200-8052-bb330da3e466",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 577190,
-    "company": "Solidigm",
-    "role": "AI Software Engineer Intern",
-    "location": "Longmont, us",
-    "source": "SmartRecruiters",
-    "status": "not_applied",
-    "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
-    "id": 583038,
-    "company": "Sonatype",
-    "role": "Software Engineer Intern - 2027 Summer",
-    "location": "Atlanta, GA - Hybrid",
-    "source": "Lever",
-    "status": "not_applied",
-    "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
-    "id": 576942,
-    "company": "Minitab",
-    "role": "Software Quality Engineer",
-    "location": "State College, Pennsylvania, United States",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/minitab/jobs/8031354003",
     "age": "6d",
     "is_internship": false
   }
