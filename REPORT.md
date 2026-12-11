@@ -40,7 +40,7 @@
 | Anduril | Production Software Engineer | Fort Collins, Colorado, United States | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007) | 2d |
 | GitLab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) | 2d |
 | Experian | Software Engineer | United States, UNITED STATES, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/Experian/744000166033199-software-engineer) | 2d |
-| Eastern Research Group | Production Engineer | Indian Head, MD | Lever | not_applied | [Apply](https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3) | 2d |
+| Eastern Research Group | Production Engineer | Indian Head, MD | Lever | not_applied | [Apply](https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3) | 3d |
 | Dyna Robotics | Robotics Software Engineer, Onboard Runtime | Redwood City, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837) | 3d |
 | Dyna Robotics | Robotics Software Engineer, Robot API & SDK | Redwood City, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583) | 3d |
 | REGENT | Modeling & Simulation Engineer, Software & Integration | North Kingstown, Rhode Island, USA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/REGENT/fc1eb0e4-3206-4bf7-b850-ca25efcefc11) | 3d |
