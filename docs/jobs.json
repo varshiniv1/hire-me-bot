@@ -29,7 +29,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -44,17 +44,6 @@
     "is_internship": false
   },
   {
-    "id": 592036,
-    "company": "KAMP Live Studio | TikTok Shop Partner",
-    "role": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-ai-intern-part-time-hybrid-spring-2027-at-kamp-live-studio-tiktok-shop-partner-4500564904",
-    "age": "2d",
-    "is_internship": true
-  },
-  {
     "id": 592040,
     "company": "Christian Healthcare Ministries",
     "role": "Software Engineer I (Hybrid)",
@@ -64,6 +53,17 @@
     "url": "https://www.linkedin.com/jobs/view/software-engineer-i-hybrid-at-christian-healthcare-ministries-4492088677",
     "age": "2d",
     "is_internship": false
+  },
+  {
+    "id": 592036,
+    "company": "KAMP Live Studio | TikTok Shop Partner",
+    "role": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/software-ai-intern-part-time-hybrid-spring-2027-at-kamp-live-studio-tiktok-shop-partner-4500564904",
+    "age": "2d",
+    "is_internship": true
   },
   {
     "id": 592031,
@@ -132,8 +132,8 @@
     "is_internship": false
   },
   {
-    "id": 590224,
-    "company": "NICE",
+    "id": 590225,
+    "company": "NiCE",
     "role": "AI Software Engineer ",
     "location": "USA - Sandy, UT",
     "source": "Greenhouse",
@@ -143,8 +143,8 @@
     "is_internship": false
   },
   {
-    "id": 590225,
-    "company": "NiCE",
+    "id": 590224,
+    "company": "NICE",
     "role": "AI Software Engineer ",
     "location": "USA - Sandy, UT",
     "source": "Greenhouse",
@@ -174,6 +174,17 @@
     "url": "https://job-boards.greenhouse.io/shipbobinc/jobs/4744192005",
     "age": "2d",
     "is_internship": false
+  },
+  {
+    "id": 592670,
+    "company": "Smartsheet",
+    "role": "Software Engineering Internship, Knowledge Graph Team",
+    "location": "Bellevue, WA, USA",
+    "source": "Greenhouse",
+    "status": "not_applied",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+    "age": "2d",
+    "is_internship": true
   },
   {
     "id": 590384,
@@ -209,13 +220,13 @@
     "is_internship": false
   },
   {
-    "id": 592043,
-    "company": "Meta",
-    "role": "Software Engineer, Ads Capacity Management (Technical Leadership)",
-    "location": "New York, New York, USA",
+    "id": 592035,
+    "company": "Freewheel",
+    "role": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
+    "location": "Reston, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1186801060360569/",
+    "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280",
     "age": "3d",
     "is_internship": false
   },
@@ -231,13 +242,13 @@
     "is_internship": false
   },
   {
-    "id": 592029,
-    "company": "Emonics LLC",
-    "role": "Backend Python Developer - Entry Level",
-    "location": "Pittsburgh, Pennsylvania, USA",
+    "id": 592028,
+    "company": "Appian Corporation",
+    "role": "Software Engineer II - Customer Networking",
+    "location": "McLean, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4500143471",
+    "url": "https://careers.appian.com/jobs/8473884-software-engineer-ii---customer-networking",
     "age": "3d",
     "is_internship": false
   },
@@ -253,13 +264,13 @@
     "is_internship": true
   },
   {
-    "id": 592035,
-    "company": "Freewheel",
-    "role": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
-    "location": "Reston, Virginia, USA",
+    "id": 592029,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Pittsburgh, Pennsylvania, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4500143471",
     "age": "3d",
     "is_internship": false
   },
@@ -275,13 +286,13 @@
     "is_internship": false
   },
   {
-    "id": 592028,
-    "company": "Appian Corporation",
-    "role": "Software Engineer II - Customer Networking",
-    "location": "McLean, Virginia, USA",
+    "id": 592043,
+    "company": "Meta",
+    "role": "Software Engineer, Ads Capacity Management (Technical Leadership)",
+    "location": "New York, New York, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://careers.appian.com/jobs/8473884-software-engineer-ii---customer-networking",
+    "url": "https://www.metacareers.com/profile/job_details/1186801060360569/",
     "age": "3d",
     "is_internship": false
   },
@@ -297,8 +308,8 @@
     "is_internship": false
   },
   {
-    "id": 588771,
-    "company": "NBCUniversal",
+    "id": 588576,
+    "company": "DreamWorks Animation",
     "role": "Jr. Software Engineer",
     "location": "Universal City, CALIFORNIA, us",
     "source": "SmartRecruiters",
@@ -308,8 +319,8 @@
     "is_internship": false
   },
   {
-    "id": 588576,
-    "company": "DreamWorks Animation",
+    "id": 588771,
+    "company": "NBCUniversal",
     "role": "Jr. Software Engineer",
     "location": "Universal City, CALIFORNIA, us",
     "source": "SmartRecruiters",
@@ -341,28 +352,6 @@
     "is_internship": false
   },
   {
-    "id": 588355,
-    "company": "Headway Tek Inc",
-    "role": "Site Reliability Engineer (SRE) - Snowflake Cotex AWS Bedrock",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/site-reliability-engineer-sre-snowflake-cotex-aws-bedrock-at-headway-tek-inc-4499605635",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 592046,
-    "company": "Microsoft",
-    "role": "Software Engineering II - CTJ - Poly",
-    "location": "Annapolis, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.talent.com/view?id=644899317982694726",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
     "id": 588357,
     "company": "NBCUniversal",
     "role": "Site Reliability Engineer",
@@ -370,28 +359,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.ziprecruiter.com/c/nbc-universal/Job/Site-Reliability-Engineer/-in-New-York,NY?jid=fe9a00d53e294743",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 587705,
-    "company": "Amazon",
-    "role": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
-    "location": "North Reading, Massachusetts, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10625889/apply",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 592032,
-    "company": "Mayakula Computing Sdn Bhd",
-    "role": "College Graduate (Backend Engineering, Frontend Engineering)",
-    "location": "Campus, Illinois, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/college-graduate-backend-engineering-frontend-engineering-at-mayakula-computing-sdn-bhd-4500459372",
     "age": "4d",
     "is_internship": false
   },
@@ -414,6 +381,50 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/college-graduate-backend-engineering-frontend-engineering-at-mayakula-computing-sdn-bhd-4500459372",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 592046,
+    "company": "Microsoft",
+    "role": "Software Engineering II - CTJ - Poly",
+    "location": "Annapolis, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.talent.com/view?id=644899317982694726",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 592032,
+    "company": "Mayakula Computing Sdn Bhd",
+    "role": "College Graduate (Backend Engineering, Frontend Engineering)",
+    "location": "Campus, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/college-graduate-backend-engineering-frontend-engineering-at-mayakula-computing-sdn-bhd-4500459372",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 587705,
+    "company": "Amazon",
+    "role": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+    "location": "North Reading, Massachusetts, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10625889/apply",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 588355,
+    "company": "Headway Tek Inc",
+    "role": "Site Reliability Engineer (SRE) - Snowflake Cotex AWS Bedrock",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/site-reliability-engineer-sre-snowflake-cotex-aws-bedrock-at-headway-tek-inc-4499605635",
     "age": "4d",
     "is_internship": false
   },
@@ -513,7 +524,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -539,17 +550,6 @@
     "is_internship": false
   },
   {
-    "id": 592044,
-    "company": "Meta",
-    "role": "Software Engineer, Machine Learning - Ads Infra and Ranking",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1700220538324513/",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
     "id": 587462,
     "company": "Securian Financial Group",
     "role": "Software Developer (Hybrid)",
@@ -557,6 +557,17 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://hq.wd12.myworkdayjobs.com/Securian_External/job/Saint-Paul-MN-Campus/Software-Developer--Hybrid-_R-011037-1",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 588352,
+    "company": "Quantum Space",
+    "role": "Flight Software Engineer 1",
+    "location": "Rockville, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.soundcv.com/find-jobs/job/flight-software-engineer-1-quantum-space-b041f2c099f06c62",
     "age": "5d",
     "is_internship": false
   },
@@ -583,6 +594,17 @@
     "is_internship": false
   },
   {
+    "id": 592044,
+    "company": "Meta",
+    "role": "Software Engineer, Machine Learning - Ads Infra and Ranking",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/1700220538324513/",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 592034,
     "company": "CVS Health",
     "role": "Full-Stack Engineer Training Program - June 2027 Cohort",
@@ -590,17 +612,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://jobs.barmont.org/job/full-stack-engineer-training-program-june-2027-cohort/87365074/",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 588352,
-    "company": "Quantum Space",
-    "role": "Flight Software Engineer 1",
-    "location": "Rockville, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.soundcv.com/find-jobs/job/flight-software-engineer-1-quantum-space-b041f2c099f06c62",
     "age": "5d",
     "is_internship": false
   },
@@ -678,7 +689,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -689,7 +700,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -700,28 +711,6 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/REGENT/fc1eb0e4-3206-4bf7-b850-ca25efcefc11",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 592042,
-    "company": "Meta",
-    "role": "Software Engineer, Systems ML Engineering",
-    "location": "Menlo Park, California, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1473617350937591/",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 588358,
-    "company": "Meta",
-    "role": "Software Engineer, AI Research Infrastructure, FAIR",
-    "location": "Menlo Park, California, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/29546903104918834/",
     "age": "6d",
     "is_internship": false
   },
@@ -737,13 +726,13 @@
     "is_internship": false
   },
   {
-    "id": 588359,
+    "id": 592042,
     "company": "Meta",
-    "role": "Software Engineer, Machine Learning - Ads Infra and Ranking",
-    "location": "New York, New York, USA",
+    "role": "Software Engineer, Systems ML Engineering",
+    "location": "Menlo Park, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1700220538324513/",
+    "url": "https://www.metacareers.com/profile/job_details/1473617350937591/",
     "age": "6d",
     "is_internship": false
   },
@@ -755,6 +744,39 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.dice.com/job-detail/e774241f-63ee-4107-95be-24266583afd2",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 588358,
+    "company": "Meta",
+    "role": "Software Engineer, AI Research Infrastructure, FAIR",
+    "location": "Menlo Park, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/29546903104918834/",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 588359,
+    "company": "Meta",
+    "role": "Software Engineer, Machine Learning - Ads Infra and Ranking",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/1700220538324513/",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 592246,
+    "company": "DHI Group",
+    "role": "Associate Software Engineer",
+    "location": "Denver, CO; Des Moines, IA; Field",
+    "source": "Greenhouse",
+    "status": "not_applied",
+    "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
     "age": "6d",
     "is_internship": false
   },
@@ -803,6 +825,17 @@
     "is_internship": false
   },
   {
+    "id": 592104,
+    "company": "Austin Sensing Company",
+    "role": "Software Test Engineer Intern",
+    "location": "Austin, TX",
+    "source": "Ashby",
+    "status": "not_applied",
+    "url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
+    "age": "6d",
+    "is_internship": true
+  },
+  {
     "id": 584022,
     "company": "CLEAR",
     "role": "Software Development Engineer II, Infrastructure",
@@ -847,8 +880,8 @@
     "is_internship": false
   },
   {
-    "id": 584300,
-    "company": "NBCUniversal",
+    "id": 584106,
+    "company": "DreamWorks Animation",
     "role": "Site Reliability Engineer",
     "location": "New York, NEW YORK, us",
     "source": "SmartRecruiters",
@@ -858,8 +891,8 @@
     "is_internship": false
   },
   {
-    "id": 584106,
-    "company": "DreamWorks Animation",
+    "id": 584300,
+    "company": "NBCUniversal",
     "role": "Site Reliability Engineer",
     "location": "New York, NEW YORK, us",
     "source": "SmartRecruiters",
