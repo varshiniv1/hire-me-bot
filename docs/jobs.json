@@ -44,6 +44,28 @@
     "is_internship": false
   },
   {
+    "id": 595535,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 595536,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
     "id": 595105,
     "company": "Formic",
     "role": "Full Stack Software Engineer - Robotics",
@@ -51,6 +73,17 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/formic/jobs/4736745006",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 595542,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Scott, Louisiana, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.adzuna.com/details/6006181904",
     "age": "0d",
     "is_internship": false
   },
@@ -110,13 +143,13 @@
     "is_internship": false
   },
   {
-    "id": 593717,
-    "company": "FedEx Freight",
-    "role": "Full Stack Developer II",
-    "location": "FXF-US/USA/FXFMHQ/Memphis Headquarters",
-    "source": "Workday",
+    "id": 595543,
+    "company": "Ryan, LLC",
+    "role": "Full Stack AI Engineer - May 2027 Grads",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
     "status": "not_applied",
-    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676",
+    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
     "age": "1d",
     "is_internship": false
   },
@@ -128,6 +161,17 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
+    "age": "1d",
+    "is_internship": false
+  },
+  {
+    "id": 593717,
+    "company": "FedEx Freight",
+    "role": "Full Stack Developer II",
+    "location": "FXF-US/USA/FXFMHQ/Memphis Headquarters",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676",
     "age": "1d",
     "is_internship": false
   },
@@ -176,15 +220,59 @@
     "is_internship": false
   },
   {
-    "id": 592037,
-    "company": "Oracle",
-    "role": "Intern Conversion - Platform Software Engineer",
-    "location": "Baltimore, Maryland, USA",
+    "id": 595545,
+    "company": "Linuxconfig",
+    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
+    "location": "Annapolis, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.snagajob.com/jobs/1324015220",
-    "age": "3d",
+    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
+    "age": "2d",
     "is_internship": true
+  },
+  {
+    "id": 595549,
+    "company": "Certify",
+    "role": "Technology Software Engineering Internship",
+    "location": "Gaithersburg, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jooble.org/rjdp/-3882523368041188215",
+    "age": "2d",
+    "is_internship": true
+  },
+  {
+    "id": 595550,
+    "company": "Thurn Partners",
+    "role": "Core Software Engineer, Reliability",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/core-software-engineer-reliability-at-thurn-partners-4499994336",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 595541,
+    "company": "RightClick",
+    "role": "Front End Engineer",
+    "location": "Greenwich, Connecticut, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/front-end-engineer-at-rightclick-4448054497",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 595539,
+    "company": "Albertsons Company",
+    "role": "Front End Entry Level",
+    "location": "Catonsville, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.talent.com/view?id=615459424987262282",
+    "age": "2d",
+    "is_internship": false
   },
   {
     "id": 592039,
@@ -196,6 +284,17 @@
     "url": "https://www.learn4good.com/jobs/fort-worth/texas/software_development/5723727708/e/",
     "age": "3d",
     "is_internship": false
+  },
+  {
+    "id": 592037,
+    "company": "Oracle",
+    "role": "Intern Conversion - Platform Software Engineer",
+    "location": "Baltimore, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.snagajob.com/jobs/1324015220",
+    "age": "3d",
+    "is_internship": true
   },
   {
     "id": 590034,
@@ -220,17 +319,6 @@
     "is_internship": false
   },
   {
-    "id": 592036,
-    "company": "KAMP Live Studio | TikTok Shop Partner",
-    "role": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-ai-intern-part-time-hybrid-spring-2027-at-kamp-live-studio-tiktok-shop-partner-4500564904",
-    "age": "4d",
-    "is_internship": true
-  },
-  {
     "id": 592031,
     "company": "Albertsons",
     "role": "Front End Entry Level",
@@ -251,6 +339,83 @@
     "url": "https://www.linkedin.com/jobs/view/software-engineer-i-hybrid-at-christian-healthcare-ministries-4492088677",
     "age": "4d",
     "is_internship": false
+  },
+  {
+    "id": 592036,
+    "company": "KAMP Live Studio | TikTok Shop Partner",
+    "role": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/software-ai-intern-part-time-hybrid-spring-2027-at-kamp-live-studio-tiktok-shop-partner-4500564904",
+    "age": "4d",
+    "is_internship": true
+  },
+  {
+    "id": 595534,
+    "company": "Oracle",
+    "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
+    "location": "Largo, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.snagajob.com/jobs/1324015425",
+    "age": "4d",
+    "is_internship": true
+  },
+  {
+    "id": 595538,
+    "company": "SynergisticIT",
+    "role": "Junior Backend Engineer",
+    "location": "Utah, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.recruit.net/job/junior-backend-engineer-jobs/948C5CCB7CB17666",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 595540,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Menifee, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-sun-city-ca--6c9665c7-130c-4da2-846b-d120053d263b",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 595546,
+    "company": "ELDEC Aerospace Corp.",
+    "role": "Software Engineering Intern",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.nln.org/job/director-of-connected-care-infrastructure-25k-sign-on-and-10k-relocation-juneau-ak-ad15b1462b631551d9edbe1a0c021ff0b",
+    "age": "4d",
+    "is_internship": true
+  },
+  {
+    "id": 595547,
+    "company": "ELDEC Aerospace Corp.",
+    "role": "Software Engineering Intern",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.nln.org/job/director-of-connected-care-infrastructure-25k-sign-on-and-10k-relocation-juneau-ak-ad15b1462b631551d9edbe1a0c021ff0b",
+    "age": "4d",
+    "is_internship": true
+  },
+  {
+    "id": 595548,
+    "company": "Oracle",
+    "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
+    "location": "Largo, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.snagajob.com/jobs/1324015425",
+    "age": "4d",
+    "is_internship": true
   },
   {
     "id": 590472,
@@ -396,13 +561,13 @@
     "is_internship": false
   },
   {
-    "id": 592038,
-    "company": "Seaglass Technology Partners, LLC",
-    "role": "Junior Software Engineer",
-    "location": "Salt Lake City, Utah, USA",
+    "id": 595551,
+    "company": "Epic",
+    "role": "Entry-Level Software Developer",
+    "location": "Grand Rapids, Michigan, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-software-engineer-at-seaglass-technology-partners-llc-4501028478",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4363407599",
     "age": "5d",
     "is_internship": false
   },
@@ -418,6 +583,39 @@
     "is_internship": false
   },
   {
+    "id": 592043,
+    "company": "Meta",
+    "role": "Software Engineer, Ads Capacity Management (Technical Leadership)",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/1186801060360569/",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 592038,
+    "company": "Seaglass Technology Partners, LLC",
+    "role": "Junior Software Engineer",
+    "location": "Salt Lake City, Utah, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/junior-software-engineer-at-seaglass-technology-partners-llc-4501028478",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 595537,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Pittsburgh, Pennsylvania, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobright.ai/jobs/info/6b1c036d2e69ff207dfb9c62?visit=entry-level-back-end-developer-tucson-az-jobs-in-united-states",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 592035,
     "company": "Freewheel",
     "role": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
@@ -427,6 +625,17 @@
     "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280",
     "age": "5d",
     "is_internship": false
+  },
+  {
+    "id": 590505,
+    "company": "Veradigm",
+    "role": "Software Development Intern",
+    "location": "Raleigh, NC",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
+    "age": "5d",
+    "is_internship": true
   },
   {
     "id": 592028,
@@ -447,28 +656,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4500143471",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 590505,
-    "company": "Veradigm",
-    "role": "Software Development Intern",
-    "location": "Raleigh, NC",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
-    "age": "5d",
-    "is_internship": true
-  },
-  {
-    "id": 592043,
-    "company": "Meta",
-    "role": "Software Engineer, Ads Capacity Management (Technical Leadership)",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1186801060360569/",
     "age": "5d",
     "is_internship": false
   },
@@ -528,13 +715,13 @@
     "is_internship": false
   },
   {
-    "id": 592030,
-    "company": "Mayakula Computing Sdn Bhd",
-    "role": "College Graduate (Backend Engineering, Frontend Engineering)",
-    "location": "Campus, Illinois, USA",
+    "id": 588357,
+    "company": "NBCUniversal",
+    "role": "Site Reliability Engineer",
+    "location": "New York, New York, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/college-graduate-backend-engineering-frontend-engineering-at-mayakula-computing-sdn-bhd-4500459372",
+    "url": "https://www.ziprecruiter.com/c/nbc-universal/Job/Site-Reliability-Engineer/-in-New-York,NY?jid=fe9a00d53e294743",
     "age": "6d",
     "is_internship": false
   },
@@ -550,6 +737,17 @@
     "is_internship": false
   },
   {
+    "id": 592046,
+    "company": "Microsoft",
+    "role": "Software Engineering II - CTJ - Poly",
+    "location": "Annapolis, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.talent.com/view?id=644899317982694726",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
     "id": 592041,
     "company": "Epic",
     "role": "Software Engineer",
@@ -557,17 +755,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/software-engineer-at-epic-3986115572",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 588357,
-    "company": "NBCUniversal",
-    "role": "Site Reliability Engineer",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/nbc-universal/Job/Site-Reliability-Engineer/-in-New-York,NY?jid=fe9a00d53e294743",
     "age": "6d",
     "is_internship": false
   },
@@ -583,6 +770,17 @@
     "is_internship": false
   },
   {
+    "id": 592030,
+    "company": "Mayakula Computing Sdn Bhd",
+    "role": "College Graduate (Backend Engineering, Frontend Engineering)",
+    "location": "Campus, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/college-graduate-backend-engineering-frontend-engineering-at-mayakula-computing-sdn-bhd-4500459372",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
     "id": 587705,
     "company": "Amazon",
     "role": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
@@ -594,13 +792,13 @@
     "is_internship": false
   },
   {
-    "id": 592046,
-    "company": "Microsoft",
-    "role": "Software Engineering II - CTJ - Poly",
-    "location": "Annapolis, Maryland, USA",
+    "id": 595544,
+    "company": "Freewheel",
+    "role": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
+    "location": "Reston, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.talent.com/view?id=644899317982694726",
+    "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280",
     "age": "6d",
     "is_internship": false
   },
