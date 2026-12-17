@@ -139,7 +139,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.adzuna.com/details/6006181904",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -198,17 +198,6 @@
     "is_internship": false
   },
   {
-    "id": 595124,
-    "company": "Gorbel",
-    "role": "Software Engineer",
-    "location": "USA, New York, Victor",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
     "id": 595543,
     "company": "Ryan, LLC",
     "role": "Full Stack AI Engineer - May 2027 Grads",
@@ -227,6 +216,28 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 595124,
+    "company": "Gorbel",
+    "role": "Software Engineer",
+    "location": "USA, New York, Victor",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 596629,
+    "company": "Nordson",
+    "role": "Software Engineer I",
+    "location": "USA - California - Carlsbad",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
     "age": "2d",
     "is_internship": false
   },
@@ -264,26 +275,15 @@
     "is_internship": false
   },
   {
-    "id": 595545,
-    "company": "Linuxconfig",
-    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
-    "location": "Annapolis, Maryland, USA",
+    "id": 595549,
+    "company": "Certify",
+    "role": "Technology Software Engineering Internship",
+    "location": "Gaithersburg, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
+    "url": "https://jooble.org/rjdp/-3882523368041188215",
     "age": "3d",
     "is_internship": true
-  },
-  {
-    "id": 594976,
-    "company": "Chickasaw Nation Industries",
-    "role": "BI/QlikSense Software Developer",
-    "location": "Silver Spring, MD",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
-    "age": "3d",
-    "is_internship": false
   },
   {
     "id": 595550,
@@ -297,15 +297,26 @@
     "is_internship": false
   },
   {
-    "id": 595549,
-    "company": "Certify",
-    "role": "Technology Software Engineering Internship",
-    "location": "Gaithersburg, Maryland, USA",
+    "id": 595545,
+    "company": "Linuxconfig",
+    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
+    "location": "Annapolis, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://jooble.org/rjdp/-3882523368041188215",
+    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
     "age": "3d",
     "is_internship": true
+  },
+  {
+    "id": 595541,
+    "company": "RightClick",
+    "role": "Front End Engineer",
+    "location": "Greenwich, Connecticut, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/front-end-engineer-at-rightclick-4448054497",
+    "age": "3d",
+    "is_internship": false
   },
   {
     "id": 595539,
@@ -319,14 +330,25 @@
     "is_internship": false
   },
   {
-    "id": 595541,
-    "company": "RightClick",
-    "role": "Front End Engineer",
-    "location": "Greenwich, Connecticut, USA",
+    "id": 594976,
+    "company": "Chickasaw Nation Industries",
+    "role": "BI/QlikSense Software Developer",
+    "location": "Silver Spring, MD",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 592039,
+    "company": "IXO",
+    "role": "Software Engineering Contributor \u2014 Student or Recent Graduate",
+    "location": "Fort Worth, Texas, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/front-end-engineer-at-rightclick-4448054497",
-    "age": "3d",
+    "url": "https://www.learn4good.com/jobs/fort-worth/texas/software_development/5723727708/e/",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -341,17 +363,6 @@
     "is_internship": true
   },
   {
-    "id": 592039,
-    "company": "IXO",
-    "role": "Software Engineering Contributor \u2014 Student or Recent Graduate",
-    "location": "Fort Worth, Texas, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.learn4good.com/jobs/fort-worth/texas/software_development/5723727708/e/",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
     "id": 590034,
     "company": "Dyna Robotics",
     "role": "Forward Deployed Engineer, Robotics Software ",
@@ -359,7 +370,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -374,24 +385,13 @@
     "is_internship": false
   },
   {
-    "id": 592031,
-    "company": "Albertsons",
-    "role": "Front End Entry Level",
-    "location": "Bowie, Maryland, USA",
+    "id": 595547,
+    "company": "ELDEC Aerospace Corp.",
+    "role": "Software Engineering Intern",
+    "location": "Washington, District of Columbia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Bowie,MD?jid=09346eed3ab0738c",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 592036,
-    "company": "KAMP Live Studio | TikTok Shop Partner",
-    "role": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-ai-intern-part-time-hybrid-spring-2027-at-kamp-live-studio-tiktok-shop-partner-4500564904",
+    "url": "https://jobs.nln.org/job/director-of-connected-care-infrastructure-25k-sign-on-and-10k-relocation-juneau-ak-ad15b1462b631551d9edbe1a0c021ff0b",
     "age": "5d",
     "is_internship": true
   },
@@ -407,35 +407,24 @@
     "is_internship": false
   },
   {
-    "id": 595540,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Menifee, California, USA",
+    "id": 592036,
+    "company": "KAMP Live Studio | TikTok Shop Partner",
+    "role": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
+    "location": "New York, New York, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-sun-city-ca--6c9665c7-130c-4da2-846b-d120053d263b",
+    "url": "https://www.linkedin.com/jobs/view/software-ai-intern-part-time-hybrid-spring-2027-at-kamp-live-studio-tiktok-shop-partner-4500564904",
     "age": "5d",
-    "is_internship": false
+    "is_internship": true
   },
   {
-    "id": 595548,
+    "id": 595534,
     "company": "Oracle",
     "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
     "location": "Largo, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.snagajob.com/jobs/1324015425",
-    "age": "5d",
-    "is_internship": true
-  },
-  {
-    "id": 595547,
-    "company": "ELDEC Aerospace Corp.",
-    "role": "Software Engineering Intern",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jobs.nln.org/job/director-of-connected-care-infrastructure-25k-sign-on-and-10k-relocation-juneau-ak-ad15b1462b631551d9edbe1a0c021ff0b",
     "age": "5d",
     "is_internship": true
   },
@@ -451,6 +440,17 @@
     "is_internship": true
   },
   {
+    "id": 595548,
+    "company": "Oracle",
+    "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
+    "location": "Largo, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.snagajob.com/jobs/1324015425",
+    "age": "5d",
+    "is_internship": true
+  },
+  {
     "id": 595538,
     "company": "SynergisticIT",
     "role": "Junior Backend Engineer",
@@ -462,15 +462,26 @@
     "is_internship": false
   },
   {
-    "id": 595534,
-    "company": "Oracle",
-    "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
-    "location": "Largo, Maryland, USA",
+    "id": 595540,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Menifee, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.snagajob.com/jobs/1324015425",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-sun-city-ca--6c9665c7-130c-4da2-846b-d120053d263b",
     "age": "5d",
-    "is_internship": true
+    "is_internship": false
+  },
+  {
+    "id": 592031,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Bowie, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Bowie,MD?jid=09346eed3ab0738c",
+    "age": "5d",
+    "is_internship": false
   },
   {
     "id": 590472,
@@ -616,59 +627,15 @@
     "is_internship": false
   },
   {
-    "id": 592029,
-    "company": "Emonics LLC",
-    "role": "Backend Python Developer - Entry Level",
-    "location": "Pittsburgh, Pennsylvania, USA",
+    "id": 592028,
+    "company": "Appian Corporation",
+    "role": "Software Engineer II - Customer Networking",
+    "location": "McLean, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4500143471",
+    "url": "https://careers.appian.com/jobs/8473884-software-engineer-ii---customer-networking",
     "age": "6d",
     "is_internship": false
-  },
-  {
-    "id": 592043,
-    "company": "Meta",
-    "role": "Software Engineer, Ads Capacity Management (Technical Leadership)",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1186801060360569/",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 592035,
-    "company": "Freewheel",
-    "role": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
-    "location": "Reston, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 590478,
-    "company": "Texas Capital Bank",
-    "role": "Full Stack AI Developer",
-    "location": "Richardson, TX",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/Full-Stack-AI-Developer_JR106482",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 590505,
-    "company": "Veradigm",
-    "role": "Software Development Intern",
-    "location": "Raleigh, NC",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
-    "age": "6d",
-    "is_internship": true
   },
   {
     "id": 595537,
@@ -678,28 +645,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://jobright.ai/jobs/info/6b1c036d2e69ff207dfb9c62?visit=entry-level-back-end-developer-tucson-az-jobs-in-united-states",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 595551,
-    "company": "Epic",
-    "role": "Entry-Level Software Developer",
-    "location": "Grand Rapids, Michigan, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4363407599",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 592028,
-    "company": "Appian Corporation",
-    "role": "Software Engineer II - Customer Networking",
-    "location": "McLean, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://careers.appian.com/jobs/8473884-software-engineer-ii---customer-networking",
     "age": "6d",
     "is_internship": false
   },
@@ -715,6 +660,72 @@
     "is_internship": false
   },
   {
+    "id": 595551,
+    "company": "Epic",
+    "role": "Entry-Level Software Developer",
+    "location": "Grand Rapids, Michigan, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4363407599",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 592029,
+    "company": "Emonics LLC",
+    "role": "Backend Python Developer - Entry Level",
+    "location": "Pittsburgh, Pennsylvania, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4500143471",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 590478,
+    "company": "Texas Capital Bank",
+    "role": "Full Stack AI Developer",
+    "location": "Richardson, TX",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/Full-Stack-AI-Developer_JR106482",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 592043,
+    "company": "Meta",
+    "role": "Software Engineer, Ads Capacity Management (Technical Leadership)",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/1186801060360569/",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 590505,
+    "company": "Veradigm",
+    "role": "Software Development Intern",
+    "location": "Raleigh, NC",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
+    "age": "6d",
+    "is_internship": true
+  },
+  {
+    "id": 592035,
+    "company": "Freewheel",
+    "role": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
+    "location": "Reston, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
     "id": 589059,
     "company": "Woongjin",
     "role": "Mid. Software Engineer",
@@ -726,8 +737,8 @@
     "is_internship": false
   },
   {
-    "id": 588771,
-    "company": "NBCUniversal",
+    "id": 588576,
+    "company": "DreamWorks Animation",
     "role": "Jr. Software Engineer",
     "location": "Universal City, CALIFORNIA, us",
     "source": "SmartRecruiters",
@@ -737,8 +748,8 @@
     "is_internship": false
   },
   {
-    "id": 588576,
-    "company": "DreamWorks Animation",
+    "id": 588771,
+    "company": "NBCUniversal",
     "role": "Jr. Software Engineer",
     "location": "Universal City, CALIFORNIA, us",
     "source": "SmartRecruiters",
