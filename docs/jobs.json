@@ -88,15 +88,15 @@
     "is_internship": false
   },
   {
-    "id": 599826,
-    "company": "Copart",
-    "role": "Software Engineer Intern",
-    "location": "Dallas, TX - Headquarters",
-    "source": "Workday",
+    "id": 600516,
+    "company": "Amazon",
+    "role": "Software Development Engineer",
+    "location": "Cupertino, California, USA",
+    "source": "amazon",
     "status": "not_applied",
-    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+    "url": "https://account.amazon.jobs/jobs/10508336/apply",
     "age": "0d",
-    "is_internship": true
+    "is_internship": false
   },
   {
     "id": 599621,
@@ -108,6 +108,17 @@
     "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
     "age": "0d",
     "is_internship": false
+  },
+  {
+    "id": 599826,
+    "company": "Copart",
+    "role": "Software Engineer Intern",
+    "location": "Dallas, TX - Headquarters",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+    "age": "0d",
+    "is_internship": true
   },
   {
     "id": 598606,
@@ -139,7 +150,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -150,7 +161,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -176,28 +187,6 @@
     "is_internship": false
   },
   {
-    "id": 598226,
-    "company": "SPS Commerce",
-    "role": "Software Engineer Intern",
-    "location": "US MN Minneapolis Office",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
-    "age": "1d",
-    "is_internship": true
-  },
-  {
-    "id": 597729,
-    "company": "Amazon",
-    "role": "Software Development Engineer, SoC HAL",
-    "location": "Cupertino, California, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10613807/apply",
-    "age": "1d",
-    "is_internship": false
-  },
-  {
     "id": 597725,
     "company": "BJ's Wholesale Club",
     "role": "Full Time Front End Supervisor",
@@ -218,6 +207,28 @@
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497",
     "age": "1d",
     "is_internship": false
+  },
+  {
+    "id": 597729,
+    "company": "Amazon",
+    "role": "Software Development Engineer, SoC HAL",
+    "location": "Cupertino, California, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10613807/apply",
+    "age": "1d",
+    "is_internship": false
+  },
+  {
+    "id": 598226,
+    "company": "SPS Commerce",
+    "role": "Software Engineer Intern",
+    "location": "US MN Minneapolis Office",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+    "age": "1d",
+    "is_internship": true
   },
   {
     "id": 596097,
@@ -260,7 +271,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -271,7 +282,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -282,7 +293,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -293,7 +304,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -304,7 +315,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -315,11 +326,11 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
-    "id": 595535,
+    "id": 595536,
     "company": "Emonics LLC",
     "role": "Backend Python Developer - Entry Level",
     "location": "Washington, District of Columbia, USA",
@@ -330,7 +341,7 @@
     "is_internship": false
   },
   {
-    "id": 595536,
+    "id": 595535,
     "company": "Emonics LLC",
     "role": "Backend Python Developer - Entry Level",
     "location": "Washington, District of Columbia, USA",
@@ -403,7 +414,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8987543002",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -414,28 +425,6 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 595543,
-    "company": "Ryan, LLC",
-    "role": "Full Stack AI Engineer - May 2027 Grads",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 596629,
-    "company": "Nordson",
-    "role": "Software Engineer I",
-    "location": "USA - California - Carlsbad",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
     "age": "3d",
     "is_internship": false
   },
@@ -451,6 +440,17 @@
     "is_internship": false
   },
   {
+    "id": 595543,
+    "company": "Ryan, LLC",
+    "role": "Full Stack AI Engineer - May 2027 Grads",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
     "id": 595124,
     "company": "Gorbel",
     "role": "Software Engineer",
@@ -458,6 +458,17 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 596629,
+    "company": "Nordson",
+    "role": "Software Engineer I",
+    "location": "USA - California - Carlsbad",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
     "age": "3d",
     "is_internship": false
   },
@@ -480,7 +491,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -493,6 +504,39 @@
     "url": "https://job-boards.greenhouse.io/enova/jobs/8485348",
     "age": "4d",
     "is_internship": false
+  },
+  {
+    "id": 595550,
+    "company": "Thurn Partners",
+    "role": "Core Software Engineer, Reliability",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/core-software-engineer-reliability-at-thurn-partners-4499994336",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 594976,
+    "company": "Chickasaw Nation Industries",
+    "role": "BI/QlikSense Software Developer",
+    "location": "Silver Spring, MD",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 595545,
+    "company": "Linuxconfig",
+    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
+    "location": "Annapolis, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
+    "age": "4d",
+    "is_internship": true
   },
   {
     "id": 595549,
@@ -524,39 +568,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/front-end-engineer-at-rightclick-4448054497",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 595545,
-    "company": "Linuxconfig",
-    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
-    "location": "Annapolis, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
-    "age": "4d",
-    "is_internship": true
-  },
-  {
-    "id": 595550,
-    "company": "Thurn Partners",
-    "role": "Core Software Engineer, Reliability",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/core-software-engineer-reliability-at-thurn-partners-4499994336",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 594976,
-    "company": "Chickasaw Nation Industries",
-    "role": "BI/QlikSense Software Developer",
-    "location": "Silver Spring, MD",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
     "age": "4d",
     "is_internship": false
   },
@@ -605,17 +616,6 @@
     "is_internship": false
   },
   {
-    "id": 595547,
-    "company": "ELDEC Aerospace Corp.",
-    "role": "Software Engineering Intern",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jobs.nln.org/job/director-of-connected-care-infrastructure-25k-sign-on-and-10k-relocation-juneau-ak-ad15b1462b631551d9edbe1a0c021ff0b",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
     "id": 595546,
     "company": "ELDEC Aerospace Corp.",
     "role": "Software Engineering Intern",
@@ -660,17 +660,6 @@
     "is_internship": false
   },
   {
-    "id": 595548,
-    "company": "Oracle",
-    "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
-    "location": "Largo, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.snagajob.com/jobs/1324015425",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
     "id": 592031,
     "company": "Albertsons",
     "role": "Front End Entry Level",
@@ -678,6 +667,17 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Bowie,MD?jid=09346eed3ab0738c",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 595540,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Menifee, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-sun-city-ca--6c9665c7-130c-4da2-846b-d120053d263b",
     "age": "6d",
     "is_internship": false
   },
@@ -693,15 +693,26 @@
     "is_internship": false
   },
   {
-    "id": 595540,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Menifee, California, USA",
+    "id": 595548,
+    "company": "Oracle",
+    "role": "Intern Conversion - Platform Software Engineer - Now Hiring",
+    "location": "Largo, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-sun-city-ca--6c9665c7-130c-4da2-846b-d120053d263b",
+    "url": "https://www.snagajob.com/jobs/1324015425",
     "age": "6d",
-    "is_internship": false
+    "is_internship": true
+  },
+  {
+    "id": 595547,
+    "company": "ELDEC Aerospace Corp.",
+    "role": "Software Engineering Intern",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.nln.org/job/director-of-connected-care-infrastructure-25k-sign-on-and-10k-relocation-juneau-ak-ad15b1462b631551d9edbe1a0c021ff0b",
+    "age": "6d",
+    "is_internship": true
   },
   {
     "id": 590472,
@@ -779,38 +790,5 @@
     "url": "https://boards.eu.greenhouse.io/nice/jobs/5077588101?gh_jid=5077588101",
     "age": "6d",
     "is_internship": false
-  },
-  {
-    "id": 590498,
-    "company": "VAST",
-    "role": "Avionics Test Software Engineer",
-    "location": "Long Beach, California, United States",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://boards.greenhouse.io/vast/jobs/4735675006?gh_jid=4735675006",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 590408,
-    "company": "ShipBob",
-    "role": "Software Development Engineer II",
-    "location": "Remote - United States",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/shipbobinc/jobs/4744192005",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 592670,
-    "company": "Smartsheet",
-    "role": "Software Engineering Internship, Knowledge Graph Team",
-    "location": "Bellevue, WA, USA",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
-    "age": "6d",
-    "is_internship": true
   }
 ]
