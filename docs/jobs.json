@@ -249,7 +249,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -436,7 +436,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.adzuna.com/details/6006181904",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -495,13 +495,13 @@
     "is_internship": false
   },
   {
-    "id": 596629,
-    "company": "Nordson",
-    "role": "Software Engineer I",
-    "location": "USA - California - Carlsbad",
-    "source": "Workday",
+    "id": 595543,
+    "company": "Ryan, LLC",
+    "role": "Full Stack AI Engineer - May 2027 Grads",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
     "status": "not_applied",
-    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
+    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
     "age": "4d",
     "is_internship": false
   },
@@ -517,6 +517,17 @@
     "is_internship": false
   },
   {
+    "id": 596629,
+    "company": "Nordson",
+    "role": "Software Engineer I",
+    "location": "USA - California - Carlsbad",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
     "id": 595124,
     "company": "Gorbel",
     "role": "Software Engineer",
@@ -524,17 +535,6 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 595543,
-    "company": "Ryan, LLC",
-    "role": "Full Stack AI Engineer - May 2027 Grads",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
     "age": "4d",
     "is_internship": false
   },
@@ -572,17 +572,6 @@
     "is_internship": false
   },
   {
-    "id": 595539,
-    "company": "Albertsons Company",
-    "role": "Front End Entry Level",
-    "location": "Catonsville, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.talent.com/view?id=615459424987262282",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
     "id": 595541,
     "company": "RightClick",
     "role": "Front End Engineer",
@@ -605,15 +594,15 @@
     "is_internship": true
   },
   {
-    "id": 595545,
-    "company": "Linuxconfig",
-    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
-    "location": "Annapolis, Maryland, USA",
+    "id": 595539,
+    "company": "Albertsons Company",
+    "role": "Front End Entry Level",
+    "location": "Catonsville, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
+    "url": "https://www.talent.com/view?id=615459424987262282",
     "age": "5d",
-    "is_internship": true
+    "is_internship": false
   },
   {
     "id": 595550,
@@ -625,6 +614,17 @@
     "url": "https://www.linkedin.com/jobs/view/core-software-engineer-reliability-at-thurn-partners-4499994336",
     "age": "5d",
     "is_internship": false
+  },
+  {
+    "id": 595545,
+    "company": "Linuxconfig",
+    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
+    "location": "Annapolis, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
+    "age": "5d",
+    "is_internship": true
   },
   {
     "id": 594976,
@@ -658,16 +658,5 @@
     "url": "https://www.snagajob.com/jobs/1324015220",
     "age": "6d",
     "is_internship": true
-  },
-  {
-    "id": 590034,
-    "company": "Dyna Robotics",
-    "role": "Forward Deployed Engineer, Robotics Software ",
-    "location": "Redwood City, CA",
-    "source": "Ashby",
-    "status": "not_applied",
-    "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
-    "age": "6d",
-    "is_internship": false
   }
 ]

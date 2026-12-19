@@ -36,7 +36,7 @@
 | PAR Tech | Software Engineer | Remote United States | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71) | 1d |
 | Evio | Associate AI Software Engineer  | Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) | 1d |
 | Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | 1d |
-| Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 1d |
+| Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 2d |
 | Amazon | Software Development Engineer, SoC HAL | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10613807/apply) | 2d |
 | BJ's Wholesale Club | Full Time Front End Supervisor | North Canton, OH #0010 | Workday | not_applied | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/North-Canton-OH-0010/Full-Time-Front-End-Supervisor_R264506) | 2d |
 | Symbotic | New Grad- Software Engineer, Integrated Testing | USA Wilmington, MA - ITC | Workday | not_applied | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) | 2d |
@@ -52,7 +52,7 @@
 | Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 2d |
 | Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 2d |
 | Formic | Full Stack Software Engineer - Robotics | Chicago, IL \|\| Bolingbrook, IL | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/formic/jobs/4736745006) | 2d |
-| Albertsons | Front End Entry Level | Scott, Louisiana, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6006181904) | 2d |
+| Albertsons | Front End Entry Level | Scott, Louisiana, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6006181904) | 3d |
 | Shield AI | Junior 3D Graphics Software Engineer - KS | Overland Park, KS, US | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a) | 3d |
 | Anduril | Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007) | 3d |
 | Impiricus | Software Engineer | Atlanta, GA, New York, NY, or Remote, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) | 3d |
