@@ -22,11 +22,11 @@
 | Twitch | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | 0d |
 | Jobs for Humanity | Copy of Copy of Remote Software Engineer | Houston, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167935570-copy-of-copy-of-remote-software-engineer) | 0d |
 | Jobs for Humanity | Copy of Remote Software Engineer | New York, NY, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167932706-copy-of-remote-software-engineer) | 0d |
-| Jobs for Humanity | Remote Software Test Engineer | Las Vegas, NV, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167904294-remote-software-test-engineer) | 0d |
-| Jobs for Humanity | Front-End Developer | Dallas, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167904179-front-end-developer) | 0d |
-| Jobs for Humanity | Software Support Representative | Baltimore, MD, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative) | 0d |
-| Jobs for Humanity | Remote Software Engineer | Denver, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | 0d |
-| GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) | 0d |
+| Jobs for Humanity | Remote Software Test Engineer | Las Vegas, NV, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167904294-remote-software-test-engineer) | 1d |
+| Jobs for Humanity | Front-End Developer | Dallas, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167904179-front-end-developer) | 1d |
+| Jobs for Humanity | Software Support Representative | Baltimore, MD, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative) | 1d |
+| Jobs for Humanity | Remote Software Engineer | Denver, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | 1d |
+| GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) | 1d |
 | Robinhood | Software Engineer, Developer Infrastructure  | Menlo Park, CA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091) | 1d |
 | Amazon | Software Development Engineer | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10508336/apply) | 1d |
 | Amazon | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10633738/apply) | 1d |
@@ -35,7 +35,7 @@
 | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | 1d |
 | PAR Tech | Software Engineer | Remote United States | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71) | 1d |
 | Evio | Associate AI Software Engineer  | Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) | 1d |
-| Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | 1d |
+| Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | 2d |
 | Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 2d |
 | Amazon | Software Development Engineer, SoC HAL | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10613807/apply) | 2d |
 | BJ's Wholesale Club | Full Time Front End Supervisor | North Canton, OH #0010 | Workday | not_applied | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/North-Canton-OH-0010/Full-Time-Front-End-Supervisor_R264506) | 2d |
@@ -49,15 +49,15 @@
 | Robinhood | Software Engineer  | Menlo Park, CA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399) | 2d |
 | Robinhood | Software Engineer  | Menlo Park, CA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) | 2d |
 | Next Insurance | Software Engineer, Developer Experience | Boston, MA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003) | 2d |
-| Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 2d |
-| Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 2d |
-| Formic | Full Stack Software Engineer - Robotics | Chicago, IL \|\| Bolingbrook, IL | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/formic/jobs/4736745006) | 2d |
+| Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 3d |
+| Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 3d |
+| Formic | Full Stack Software Engineer - Robotics | Chicago, IL \|\| Bolingbrook, IL | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/formic/jobs/4736745006) | 3d |
 | Albertsons | Front End Entry Level | Scott, Louisiana, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6006181904) | 3d |
 | Shield AI | Junior 3D Graphics Software Engineer - KS | Overland Park, KS, US | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a) | 3d |
 | Anduril | Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007) | 3d |
 | Impiricus | Software Engineer | Atlanta, GA, New York, NY, or Remote, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) | 3d |
 | Atoms | Backend Engineer | Mountain View, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8987543002) | 3d |
-| ALTEN Technology | ADAS-  Software Engineer | Troy, Michigan, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007) | 3d |
+| ALTEN Technology | ADAS-  Software Engineer | Troy, Michigan, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007) | 4d |
 | Nordson | Software Engineer I | USA - California - Carlsbad | Workday | not_applied | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) | 4d |
 | FedEx Freight | Full Stack Developer II | FXF-US/USA/FXFMHQ/Memphis Headquarters | Workday | not_applied | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676) | 4d |
 | Gorbel | Software Engineer | USA, New York, Victor | Workday | not_applied | [Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1) | 4d |
