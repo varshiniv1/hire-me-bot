@@ -106,7 +106,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167904294-remote-software-test-engineer",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -117,7 +117,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167904179-front-end-developer",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -128,7 +128,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -139,7 +139,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -150,7 +150,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -161,6 +161,28 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 599826,
+    "company": "Copart",
+    "role": "Software Engineer Intern",
+    "location": "Dallas, TX - Headquarters",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+    "age": "2d",
+    "is_internship": true
+  },
+  {
+    "id": 601242,
+    "company": "Amazon",
+    "role": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+    "location": "San Francisco, California, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10633738/apply",
     "age": "2d",
     "is_internship": false
   },
@@ -176,17 +198,6 @@
     "is_internship": false
   },
   {
-    "id": 601242,
-    "company": "Amazon",
-    "role": "Software Engineer I, Product Engineering - Discovery & Recommendations",
-    "location": "San Francisco, California, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10633738/apply",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
     "id": 599621,
     "company": "State of North Carolina",
     "role": "Software Engineer \u2013 EHRA",
@@ -196,17 +207,6 @@
     "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
     "age": "2d",
     "is_internship": false
-  },
-  {
-    "id": 599826,
-    "company": "Copart",
-    "role": "Software Engineer Intern",
-    "location": "Dallas, TX - Headquarters",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
-    "age": "2d",
-    "is_internship": true
   },
   {
     "id": 598606,
@@ -260,7 +260,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -273,17 +273,6 @@
     "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
     "age": "3d",
     "is_internship": false
-  },
-  {
-    "id": 598226,
-    "company": "SPS Commerce",
-    "role": "Software Engineer Intern",
-    "location": "US MN Minneapolis Office",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
-    "age": "3d",
-    "is_internship": true
   },
   {
     "id": 597578,
@@ -306,6 +295,17 @@
     "url": "https://account.amazon.jobs/jobs/10613807/apply",
     "age": "3d",
     "is_internship": false
+  },
+  {
+    "id": 598226,
+    "company": "SPS Commerce",
+    "role": "Software Engineer Intern",
+    "location": "US MN Minneapolis Office",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+    "age": "3d",
+    "is_internship": true
   },
   {
     "id": 597725,
@@ -447,7 +447,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -458,7 +458,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -469,7 +469,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/formic/jobs/4736745006",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -506,17 +506,6 @@
     "is_internship": false
   },
   {
-    "id": 603278,
-    "company": "Chatoly Assistant",
-    "role": "Site Reliability Engineer Resilient, Automated Production",
-    "location": "USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/chatoly-assistant/site-reliability-engineer-resilient-automated-production-283622663/",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
     "id": 603271,
     "company": "Albertsons",
     "role": "Front End Entry Level",
@@ -524,6 +513,17 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://career.io/job/front-end-entry-level-leipsic-albertsons-f0e0f649c36b6c6703b4fa814e69174b",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 603278,
+    "company": "Chatoly Assistant",
+    "role": "Site Reliability Engineer Resilient, Automated Production",
+    "location": "USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://talents.vaia.com/companies/chatoly-assistant/site-reliability-engineer-resilient-automated-production-283622663/",
     "age": "4d",
     "is_internship": false
   },
@@ -579,17 +579,6 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 596629,
-    "company": "Nordson",
-    "role": "Software Engineer I",
-    "location": "USA - California - Carlsbad",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
     "age": "5d",
     "is_internship": false
   },
@@ -605,13 +594,13 @@
     "is_internship": false
   },
   {
-    "id": 595543,
-    "company": "Ryan, LLC",
-    "role": "Full Stack AI Engineer - May 2027 Grads",
-    "location": "Washington, District of Columbia, USA",
+    "id": 603282,
+    "company": "Galent",
+    "role": "Python Software Engineer \u2013 Data Platform",
+    "location": "Dallas, Texas, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
+    "url": "https://www.linkedin.com/jobs/view/python-software-engineer-%E2%80%93-data-platform-at-galent-4500786141",
     "age": "5d",
     "is_internship": false
   },
@@ -627,24 +616,13 @@
     "is_internship": false
   },
   {
-    "id": 603282,
-    "company": "Galent",
-    "role": "Python Software Engineer \u2013 Data Platform",
-    "location": "Dallas, Texas, USA",
-    "source": "JSearch",
+    "id": 596629,
+    "company": "Nordson",
+    "role": "Software Engineer I",
+    "location": "USA - California - Carlsbad",
+    "source": "Workday",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/python-software-engineer-%E2%80%93-data-platform-at-galent-4500786141",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 603272,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Gordonsville, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-va--ae838ffb-d229-436d-8ffb-6886989ebbbf",
+    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
     "age": "5d",
     "is_internship": false
   },
@@ -671,6 +649,17 @@
     "is_internship": false
   },
   {
+    "id": 595543,
+    "company": "Ryan, LLC",
+    "role": "Full Stack AI Engineer - May 2027 Grads",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 603277,
     "company": "Tech20 Solutions",
     "role": "Artificial intelligence (AI) Full Stack Engineer",
@@ -693,6 +682,17 @@
     "is_internship": false
   },
   {
+    "id": 603272,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Gordonsville, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-va--ae838ffb-d229-436d-8ffb-6886989ebbbf",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 593221,
     "company": "Palantir",
     "role": "Full Stack Software Engineer - Sovereign AI Platform",
@@ -702,6 +702,17 @@
     "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
     "age": "5d",
     "is_internship": false
+  },
+  {
+    "id": 605719,
+    "company": "Keyfactor",
+    "role": "Software Development Intern, Analytics & AI",
+    "location": "United States (Remote)",
+    "source": "Greenhouse",
+    "status": "not_applied",
+    "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+    "age": "5d",
+    "is_internship": true
   },
   {
     "id": 593303,
@@ -722,41 +733,8 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/enova/jobs/8485348",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 595550,
-    "company": "Thurn Partners",
-    "role": "Core Software Engineer, Reliability",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/core-software-engineer-reliability-at-thurn-partners-4499994336",
     "age": "6d",
     "is_internship": false
-  },
-  {
-    "id": 603284,
-    "company": "Microsoft",
-    "role": "Software Engineering II - CTJ - Poly",
-    "location": "Redmond, Washington, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Microsoft/Job/Software-Engineering-II-CTJ-Poly/-in-Redmond,WA?jid=f6bbe2ccda9b8bb0",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 595545,
-    "company": "Linuxconfig",
-    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
-    "location": "Annapolis, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
-    "age": "6d",
-    "is_internship": true
   },
   {
     "id": 595539,
@@ -781,15 +759,15 @@
     "is_internship": true
   },
   {
-    "id": 595541,
-    "company": "RightClick",
-    "role": "Front End Engineer",
-    "location": "Greenwich, Connecticut, USA",
+    "id": 595545,
+    "company": "Linuxconfig",
+    "role": "AI/ML Software Engineering Intern | Build Intelligent Systems",
+    "location": "Annapolis, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/front-end-engineer-at-rightclick-4448054497",
+    "url": "https://talents.vaia.com/companies/linuxconfig/annapolis/ai-ml-software-engineering-intern-build-intelligent-systems-281203826/",
     "age": "6d",
-    "is_internship": false
+    "is_internship": true
   },
   {
     "id": 603279,
@@ -810,6 +788,39 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 603284,
+    "company": "Microsoft",
+    "role": "Software Engineering II - CTJ - Poly",
+    "location": "Redmond, Washington, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/Microsoft/Job/Software-Engineering-II-CTJ-Poly/-in-Redmond,WA?jid=f6bbe2ccda9b8bb0",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 595550,
+    "company": "Thurn Partners",
+    "role": "Core Software Engineer, Reliability",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/core-software-engineer-reliability-at-thurn-partners-4499994336",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 595541,
+    "company": "RightClick",
+    "role": "Front End Engineer",
+    "location": "Greenwich, Connecticut, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/front-end-engineer-at-rightclick-4448054497",
     "age": "6d",
     "is_internship": false
   }
