@@ -13,7 +13,7 @@
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
-| Playsaurus Inc. | LATAM - Backend Developer | Alameda, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395) | 0d |
+| Playsaurus Inc. | LATAM - Backend Developer | Alameda, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395) | 1d |
 | Benchling | Software Engineer, Data Platform | San Francisco, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | 1d |
 | Jobs for Humanity | Copy of Copy of Copy of Software Support Representative | Los Angeles, CA, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167971879-copy-of-copy-of-copy-of-software-support-representative) | 1d |
 | Jobs for Humanity | Copy of Copy of Software Support Representative | Dallas, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167971187-copy-of-copy-of-software-support-representative) | 1d |
@@ -36,7 +36,7 @@
 | PAR Tech | Software Engineer | Remote United States | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71) | 2d |
 | Evio | Associate AI Software Engineer  | Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) | 2d |
 | Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | 2d |
-| Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 2d |
+| Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 3d |
 | BJ's Wholesale Club | Full Time Front End Supervisor | North Canton, OH #0010 | Workday | not_applied | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/North-Canton-OH-0010/Full-Time-Front-End-Supervisor_R264506) | 3d |
 | Albertsons Companies | Front End Entry Level | Texas, USA | JSearch | not_applied | [Apply](https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-slaton--techmap_us_eofd.fa.us6_804774) | 3d |
 | Symbotic | New Grad- Software Engineer, Integrated Testing | USA Wilmington, MA - ITC | Workday | not_applied | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) | 3d |
@@ -54,7 +54,7 @@
 | Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 3d |
 | Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 3d |
 | Formic | Full Stack Software Engineer - Robotics | Chicago, IL \|\| Bolingbrook, IL | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/formic/jobs/4736745006) | 3d |
-| Albertsons | Front End Entry Level | Scott, Louisiana, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6006181904) | 3d |
+| Albertsons | Front End Entry Level | Scott, Louisiana, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6006181904) | 4d |
 | Albertsons | Front End Entry Level | Leipsic, Delaware, USA | JSearch | not_applied | [Apply](https://career.io/job/front-end-entry-level-leipsic-albertsons-f0e0f649c36b6c6703b4fa814e69174b) | 4d |
 | Apex Informatics | Front End Developer | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875) | 4d |
 | UST España & Latam | Remote Angular 20 Front-End Developer (Junior-Mid) | New York, New York, USA | JSearch | not_applied | [Apply](https://bebee.com/us/jobs/remote-angular-20-front-end-developer-junior-mid-ust-espana-latam-new-york--lensa-7428_12b47ed3a20374f5209e47acc337a4158088a936a7055608bfa3adc6f0290b98) | 4d |
