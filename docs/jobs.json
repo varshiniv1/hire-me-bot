@@ -7,7 +7,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -139,7 +139,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -150,7 +150,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -161,28 +161,6 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 599621,
-    "company": "State of North Carolina",
-    "role": "Software Engineer \u2013 EHRA",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 601242,
-    "company": "Amazon",
-    "role": "Software Engineer I, Product Engineering - Discovery & Recommendations",
-    "location": "San Francisco, California, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10633738/apply",
     "age": "3d",
     "is_internship": false
   },
@@ -207,6 +185,28 @@
     "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
     "age": "3d",
     "is_internship": true
+  },
+  {
+    "id": 601242,
+    "company": "Amazon",
+    "role": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+    "location": "San Francisco, California, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10633738/apply",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 599621,
+    "company": "State of North Carolina",
+    "role": "Software Engineer \u2013 EHRA",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
+    "age": "3d",
+    "is_internship": false
   },
   {
     "id": 598606,
@@ -271,28 +271,6 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 598226,
-    "company": "SPS Commerce",
-    "role": "Software Engineer Intern",
-    "location": "US MN Minneapolis Office",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
-    "age": "4d",
-    "is_internship": true
-  },
-  {
-    "id": 597729,
-    "company": "Amazon",
-    "role": "Software Development Engineer, SoC HAL",
-    "location": "Cupertino, California, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10613807/apply",
     "age": "4d",
     "is_internship": false
   },
@@ -308,6 +286,28 @@
     "is_internship": false
   },
   {
+    "id": 603273,
+    "company": "Albertsons Companies",
+    "role": "Front End Entry Level",
+    "location": "Texas, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-slaton--techmap_us_eofd.fa.us6_804774",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 597729,
+    "company": "Amazon",
+    "role": "Software Development Engineer, SoC HAL",
+    "location": "Cupertino, California, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10613807/apply",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
     "id": 603269,
     "company": "Epic",
     "role": "Entry-Level Software Developer",
@@ -319,15 +319,15 @@
     "is_internship": false
   },
   {
-    "id": 603273,
-    "company": "Albertsons Companies",
-    "role": "Front End Entry Level",
-    "location": "Texas, USA",
-    "source": "JSearch",
+    "id": 598226,
+    "company": "SPS Commerce",
+    "role": "Software Engineer Intern",
+    "location": "US MN Minneapolis Office",
+    "source": "Workday",
     "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-slaton--techmap_us_eofd.fa.us6_804774",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
     "age": "4d",
-    "is_internship": false
+    "is_internship": true
   },
   {
     "id": 597725,
@@ -480,7 +480,29 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.adzuna.com/details/6006181904",
-    "age": "4d",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 607840,
+    "company": "Kensho",
+    "role": "Software Engineer II",
+    "location": "New York, NY",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/New-York-NY/Software-Engineer-II_332945-1",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 603271,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Leipsic, Delaware, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://career.io/job/front-end-entry-level-leipsic-albertsons-f0e0f649c36b6c6703b4fa814e69174b",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -502,17 +524,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 603271,
-    "company": "Albertsons",
-    "role": "Front End Entry Level",
-    "location": "Leipsic, Delaware, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://career.io/job/front-end-entry-level-leipsic-albertsons-f0e0f649c36b6c6703b4fa814e69174b",
     "age": "5d",
     "is_internship": false
   },
@@ -583,6 +594,17 @@
     "is_internship": false
   },
   {
+    "id": 603272,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Gordonsville, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-va--ae838ffb-d229-436d-8ffb-6886989ebbbf",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
     "id": 603276,
     "company": "Ryan",
     "role": "Full Stack AI Engineer - May 2027 Grads",
@@ -605,17 +627,6 @@
     "is_internship": false
   },
   {
-    "id": 593717,
-    "company": "FedEx Freight",
-    "role": "Full Stack Developer II",
-    "location": "FXF-US/USA/FXFMHQ/Memphis Headquarters",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
     "id": 603268,
     "company": "SynergisticIT",
     "role": "Junior Data Scientist/Entry level software developer",
@@ -627,35 +638,13 @@
     "is_internship": false
   },
   {
-    "id": 604345,
-    "company": "Lattice Semiconductor",
-    "role": "Software Development Engineer",
-    "location": "San Jose, CA",
+    "id": 593717,
+    "company": "FedEx Freight",
+    "role": "Full Stack Developer II",
+    "location": "FXF-US/USA/FXFMHQ/Memphis Headquarters",
     "source": "Workday",
     "status": "not_applied",
-    "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Software-Development-Engineer_R-103886",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 595543,
-    "company": "Ryan, LLC",
-    "role": "Full Stack AI Engineer - May 2027 Grads",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 596629,
-    "company": "Nordson",
-    "role": "Software Engineer I",
-    "location": "USA - California - Carlsbad",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
+    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Full-Stack-Developer-II_RC6676",
     "age": "6d",
     "is_internship": false
   },
@@ -671,13 +660,35 @@
     "is_internship": false
   },
   {
-    "id": 603272,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Gordonsville, Virginia, USA",
+    "id": 604345,
+    "company": "Lattice Semiconductor",
+    "role": "Software Development Engineer",
+    "location": "San Jose, CA",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Software-Development-Engineer_R-103886",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 596629,
+    "company": "Nordson",
+    "role": "Software Engineer I",
+    "location": "USA - California - Carlsbad",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 595543,
+    "company": "Ryan, LLC",
+    "role": "Full Stack AI Engineer - May 2027 Grads",
+    "location": "Washington, District of Columbia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-va--ae838ffb-d229-436d-8ffb-6886989ebbbf",
+    "url": "https://www.indeed.com/viewjob?jk=c52736bae7d7810b",
     "age": "6d",
     "is_internship": false
   },
