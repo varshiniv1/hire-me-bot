@@ -1,5 +1,38 @@
 [
   {
+    "id": 611117,
+    "company": "TRM Labs",
+    "role": "Software Engineer, Marketing AI & Automation",
+    "location": "United States",
+    "source": "Ashby",
+    "status": "not_applied",
+    "url": "https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 610856,
+    "company": "Mudflap",
+    "role": "Software Engineer, Ruby on Rails",
+    "location": "San Francisco, CA",
+    "source": "Ashby",
+    "status": "not_applied",
+    "url": "https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 610940,
+    "company": "QuEra Computing",
+    "role": "QPU Software Engineer",
+    "location": "Boston, MA, USA",
+    "source": "Greenhouse",
+    "status": "not_applied",
+    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
     "id": 609975,
     "company": "FluidStack",
     "role": "Security Software Engineer, Detection & Response",
@@ -7,6 +40,17 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5",
+    "age": "0d",
+    "is_internship": false
+  },
+  {
+    "id": 610568,
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+    "location": "Seattle, Washington, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10636036/apply",
     "age": "0d",
     "is_internship": false
   },
@@ -40,7 +84,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
-    "age": "0d",
+    "age": "1d",
     "is_internship": true
   },
   {
@@ -51,7 +95,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/kodiak/jobs/4523224009",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -88,17 +132,6 @@
     "is_internship": false
   },
   {
-    "id": 608390,
-    "company": "Copart",
-    "role": "Software Engineering Intern",
-    "location": "Dallas, TX - Headquarters",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
-    "age": "1d",
-    "is_internship": true
-  },
-  {
     "id": 608909,
     "company": "Symbotic",
     "role": "Software Engineer - Platform",
@@ -108,6 +141,17 @@
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826",
     "age": "1d",
     "is_internship": false
+  },
+  {
+    "id": 608390,
+    "company": "Copart",
+    "role": "Software Engineering Intern",
+    "location": "Dallas, TX - Headquarters",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
+    "age": "1d",
+    "is_internship": true
   },
   {
     "id": 610462,
@@ -154,17 +198,6 @@
     "is_internship": false
   },
   {
-    "id": 610457,
-    "company": "SynergisticIT",
-    "role": "Junior Level/ Entry Level Software Engineer (Remote)",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
     "id": 610464,
     "company": "SynergisticIT",
     "role": "Remote Java/Frontend Developer(Junior Level)",
@@ -177,6 +210,17 @@
   },
   {
     "id": 610459,
+    "company": "SynergisticIT",
+    "role": "Junior Level/ Entry Level Software Engineer (Remote)",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 610457,
     "company": "SynergisticIT",
     "role": "Junior Level/ Entry Level Software Engineer (Remote)",
     "location": "Washington, District of Columbia, USA",
@@ -205,7 +249,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167971879-copy-of-copy-of-copy-of-software-support-representative",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -216,7 +260,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167971187-copy-of-copy-of-software-support-representative",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -227,7 +271,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167970102-copy-of-software-support-representative",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -238,7 +282,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -352,28 +396,6 @@
     "is_internship": false
   },
   {
-    "id": 610460,
-    "company": "Synergistic IT",
-    "role": "Software Engineer (Entry Level)",
-    "location": "Gaithersburg, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jooble.org/jdp/5962939695503694586",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 610471,
-    "company": "ScoutBetter",
-    "role": "Software Engineer(Nike)",
-    "location": "Beaverton, Oregon, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-engineer-nike-at-scoutbetter-4504162358",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
     "id": 599621,
     "company": "State of North Carolina",
     "role": "Software Engineer \u2013 EHRA",
@@ -394,17 +416,6 @@
     "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
     "age": "4d",
     "is_internship": true
-  },
-  {
-    "id": 610458,
-    "company": "General Dynamics Information Technology",
-    "role": "AI Software Engineer Associate",
-    "location": "Fairfax, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.adzuna.com/details/6012333591",
-    "age": "4d",
-    "is_internship": false
   },
   {
     "id": 600516,
@@ -429,6 +440,39 @@
     "is_internship": false
   },
   {
+    "id": 610458,
+    "company": "General Dynamics Information Technology",
+    "role": "AI Software Engineer Associate",
+    "location": "Fairfax, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.adzuna.com/details/6012333591",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 610460,
+    "company": "Synergistic IT",
+    "role": "Software Engineer (Entry Level)",
+    "location": "Gaithersburg, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jooble.org/jdp/5962939695503694586",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 610471,
+    "company": "ScoutBetter",
+    "role": "Software Engineer(Nike)",
+    "location": "Beaverton, Oregon, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/software-engineer-nike-at-scoutbetter-4504162358",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
     "id": 598606,
     "company": "Gradial",
     "role": "Software Engineer, AI Agents",
@@ -447,7 +491,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -458,7 +502,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -469,7 +513,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -491,61 +535,6 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 603273,
-    "company": "Albertsons Companies",
-    "role": "Front End Entry Level",
-    "location": "Texas, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-slaton--techmap_us_eofd.fa.us6_804774",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 598226,
-    "company": "SPS Commerce",
-    "role": "Software Engineer Intern",
-    "location": "US MN Minneapolis Office",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
-    "age": "5d",
-    "is_internship": true
-  },
-  {
-    "id": 610472,
-    "company": "Nvidia",
-    "role": "Systems Software Engineer - New College Grad 2026",
-    "location": "Hillsboro, Alabama, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.recruit.net/job/systems-software-engineer-new-college-jobs/5B86A8C5F35D01DF",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 597729,
-    "company": "Amazon",
-    "role": "Software Development Engineer, SoC HAL",
-    "location": "Cupertino, California, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10613807/apply",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 610467,
-    "company": "Albertsons Companies",
-    "role": "Front End Entry Level",
-    "location": "Pennsylvania, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-upper-darby--techmap_us_eofd.fa.us6_804782",
     "age": "5d",
     "is_internship": false
   },
@@ -572,6 +561,39 @@
     "is_internship": false
   },
   {
+    "id": 603269,
+    "company": "Epic",
+    "role": "Entry-Level Software Developer",
+    "location": "West Lafayette, Indiana, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4502443849",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 598226,
+    "company": "SPS Commerce",
+    "role": "Software Engineer Intern",
+    "location": "US MN Minneapolis Office",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+    "age": "5d",
+    "is_internship": true
+  },
+  {
+    "id": 597729,
+    "company": "Amazon",
+    "role": "Software Development Engineer, SoC HAL",
+    "location": "Cupertino, California, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10613807/apply",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 597578,
     "company": "Symbotic",
     "role": "New Grad- Software Engineer, Integrated Testing",
@@ -583,13 +605,35 @@
     "is_internship": false
   },
   {
-    "id": 603269,
-    "company": "Epic",
-    "role": "Entry-Level Software Developer",
-    "location": "West Lafayette, Indiana, USA",
+    "id": 610472,
+    "company": "Nvidia",
+    "role": "Systems Software Engineer - New College Grad 2026",
+    "location": "Hillsboro, Alabama, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4502443849",
+    "url": "https://www.recruit.net/job/systems-software-engineer-new-college-jobs/5B86A8C5F35D01DF",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 603273,
+    "company": "Albertsons Companies",
+    "role": "Front End Entry Level",
+    "location": "Texas, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-slaton--techmap_us_eofd.fa.us6_804774",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 610467,
+    "company": "Albertsons Companies",
+    "role": "Front End Entry Level",
+    "location": "Pennsylvania, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-upper-darby--techmap_us_eofd.fa.us6_804782",
     "age": "5d",
     "is_internship": false
   },
@@ -634,7 +678,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -645,7 +689,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -656,7 +700,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -667,7 +711,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -678,7 +722,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -689,7 +733,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -748,17 +792,6 @@
     "is_internship": false
   },
   {
-    "id": 607840,
-    "company": "Kensho",
-    "role": "Software Engineer II",
-    "location": "New York, NY",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/New-York-NY/Software-Engineer-II_332945-1",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
     "id": 610466,
     "company": "Albertsons Companies Inc",
     "role": "Front End Entry Level",
@@ -770,6 +803,17 @@
     "is_internship": false
   },
   {
+    "id": 607840,
+    "company": "Kensho",
+    "role": "Software Engineer II",
+    "location": "New York, NY",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/New-York-NY/Software-Engineer-II_332945-1",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
     "id": 603278,
     "company": "Chatoly Assistant",
     "role": "Site Reliability Engineer Resilient, Automated Production",
@@ -777,17 +821,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://talents.vaia.com/companies/chatoly-assistant/site-reliability-engineer-resilient-automated-production-283622663/",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 603271,
-    "company": "Albertsons",
-    "role": "Front End Entry Level",
-    "location": "Leipsic, Delaware, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://career.io/job/front-end-entry-level-leipsic-albertsons-f0e0f649c36b6c6703b4fa814e69174b",
     "age": "6d",
     "is_internship": false
   },
@@ -814,6 +847,17 @@
     "is_internship": false
   },
   {
+    "id": 603271,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Leipsic, Delaware, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://career.io/job/front-end-entry-level-leipsic-albertsons-f0e0f649c36b6c6703b4fa814e69174b",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
     "id": 594691,
     "company": "Shield AI",
     "role": "Junior 3D Graphics Software Engineer - KS",
@@ -821,39 +865,6 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 594196,
-    "company": "Anduril",
-    "role": "Software Engineer",
-    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 594436,
-    "company": "Impiricus",
-    "role": "Software Engineer",
-    "location": "Atlanta, GA, New York, NY, or Remote, USA",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 594203,
-    "company": "Atoms",
-    "role": "Backend Engineer",
-    "location": "Mountain View, CA",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8987543002",
     "age": "6d",
     "is_internship": false
   }
