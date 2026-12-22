@@ -1,6 +1,6 @@
 # Job Postings Report
 
-52 postings from the last 6 days.
+51 postings from the last 6 days.
 
 ## Internships (4)
 
@@ -11,7 +11,7 @@
 | Copart | Software Engineer Intern | Dallas, TX - Headquarters | Workday | not_applied | [Apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) | 4d |
 | SPS Commerce | Software Engineer Intern | US MN Minneapolis Office | Workday | not_applied | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) | 5d |
 
-## Full-Time (48)
+## Full-Time (47)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -35,7 +35,7 @@
 | Jobs for Humanity | Software Support Representative | Baltimore, MD, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative) | 3d |
 | Jobs for Humanity | Remote Software Engineer | Denver, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | 3d |
 | GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) | 3d |
-| Robinhood | Software Engineer, Developer Infrastructure  | Menlo Park, CA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091) | 3d |
+| Robinhood | Software Engineer, Developer Infrastructure  | Menlo Park, CA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091) | 4d |
 | State of North Carolina | Software Engineer – EHRA | Wake County, NC | Workday | not_applied | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387) | 4d |
 | Amazon | Software Development Engineer | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10508336/apply) | 4d |
 | Amazon | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10633738/apply) | 4d |
@@ -45,8 +45,8 @@
 | Evio | Associate AI Software Engineer  | Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) | 4d |
 | Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | 4d |
 | Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 4d |
-| BJ's Wholesale Club | Full Time Front End Supervisor | North Canton, OH #0010 | Workday | not_applied | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/North-Canton-OH-0010/Full-Time-Front-End-Supervisor_R264506) | 5d |
 | Amazon | Software Development Engineer, SoC HAL | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10613807/apply) | 5d |
+| BJ's Wholesale Club | Full Time Front End Supervisor | North Canton, OH #0010 | Workday | not_applied | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/North-Canton-OH-0010/Full-Time-Front-End-Supervisor_R264506) | 5d |
 | Symbotic | New Grad- Software Engineer, Integrated Testing | USA Wilmington, MA - ITC | Workday | not_applied | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) | 5d |
 | Epic | Entry-Level Software Developer | West Lafayette, Indiana, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4502443849) | 5d |
 | Albertsons Companies | Front End Entry Level | Texas, USA | JSearch | not_applied | [Apply](https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-slaton--techmap_us_eofd.fa.us6_804774) | 5d |
@@ -62,5 +62,4 @@
 | Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 5d |
 | Emonics LLC | Backend Python Developer - Entry Level | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/backend-python-developer-entry-level-at-emonics-llc-4502156001) | 5d |
 | Formic | Full Stack Software Engineer - Robotics | Chicago, IL \|\| Bolingbrook, IL | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/formic/jobs/4736745006) | 5d |
-| Albertsons | Front End Entry Level | Scott, Louisiana, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6006181904) | 5d |
 
