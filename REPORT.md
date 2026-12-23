@@ -1,6 +1,6 @@
 # Job Postings Report
 
-50 postings from the last 6 days.
+49 postings from the last 6 days.
 
 ## Internships (4)
 
@@ -11,7 +11,7 @@
 | Copart | Software Engineering Intern | Dallas, TX - Headquarters | Workday | not_applied | [Apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) | 2d |
 | Copart | Software Engineer Intern | Dallas, TX - Headquarters | Workday | not_applied | [Apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) | 5d |
 
-## Full-Time (46)
+## Full-Time (45)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -28,9 +28,9 @@
 | Loft Orbital | Backend Engineer - Execution & Insights | San Francisco, CA | Lever | not_applied | [Apply](https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d) | 1d |
 | Symbotic | Software Engineer - Platform | USA Wilmington,  MA - HQ | Workday | not_applied | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826) | 2d |
 | Epic | Entry-Level Software Developer | Cincinnati, Ohio, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4470042193) | 3d |
-| Playsaurus Inc. | LATAM - Backend Developer | Alameda, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395) | 3d |
-| David Sung Lee Corporation | Web Developer or Front End Developer (HTML / CSS / Javascript) | Hoffman Estates, Illinois, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7) | 4d |
+| Playsaurus Inc. | LATAM - Backend Developer | Alameda, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395) | 4d |
 | SynergisticIT | Remote Java/Frontend Developer(Junior Level) | Wilmington, Delaware, USA | JSearch | not_applied | [Apply](https://talents.vaia.com/companies/synergisticit/wilmington/remote-java-frontend-developerjunior-level-284825335/) | 4d |
+| David Sung Lee Corporation | Web Developer or Front End Developer (HTML / CSS / Javascript) | Hoffman Estates, Illinois, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7) | 4d |
 | Medal | Site Reliability / Infrastructure Engineer | New York, New York, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/site-reliability-infrastructure-engineer-at-medal-4443418070) | 4d |
 | SynergisticIT | Junior Level/ Entry Level Software Engineer (Remote) | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a) | 4d |
 | SynergisticIT | Junior Level/ Entry Level Software Engineer (Remote) | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a) | 4d |
@@ -45,20 +45,19 @@
 | Jobs for Humanity | Remote Software Test Engineer | Las Vegas, NV, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167904294-remote-software-test-engineer) | 4d |
 | Jobs for Humanity | Front-End Developer | Dallas, TX, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167904179-front-end-developer) | 4d |
 | Jobs for Humanity | Software Support Representative | Baltimore, MD, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative) | 4d |
-| Jobs for Humanity | Remote Software Engineer | Denver, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | 4d |
-| GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) | 4d |
+| Jobs for Humanity | Remote Software Engineer | Denver, CO, us | SmartRecruiters | not_applied | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | 5d |
+| GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) | 5d |
 | Robinhood | Software Engineer, Developer Infrastructure  | Menlo Park, CA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091) | 5d |
-| Amazon | Software Development Engineer | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10508336/apply) | 5d |
 | Amazon | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10633738/apply) | 5d |
+| Amazon | Software Development Engineer | Cupertino, California, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10508336/apply) | 5d |
 | General Dynamics Information Technology | AI Software Engineer Associate | Fairfax, Virginia, USA | JSearch | not_applied | [Apply](https://www.adzuna.com/details/6012333591) | 5d |
 | Synergistic IT | Software Engineer (Entry Level) | Gaithersburg, Maryland, USA | JSearch | not_applied | [Apply](https://jooble.org/jdp/5962939695503694586) | 5d |
-| State of North Carolina | Software Engineer – EHRA | Wake County, NC | Workday | not_applied | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387) | 5d |
 | ScoutBetter | Software Engineer(Nike) | Beaverton, Oregon, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/software-engineer-nike-at-scoutbetter-4504162358) | 5d |
+| State of North Carolina | Software Engineer – EHRA | Wake County, NC | Workday | not_applied | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387) | 5d |
 | Meta | Software Engineer, Machine Learning - Full-time | Montpelier, Vermont, USA | JSearch | not_applied | [Apply](https://www.snagajob.com/jobs/1292070197) | 5d |
 | Gradial | Software Engineer, AI Agents | Seattle, WA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/gradial/jobs/4559412009) | 5d |
 | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | 5d |
 | PAR Tech | Software Engineer | Remote United States | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/PAR%20Technology/5019267a-84cf-4cea-9878-1057ec2b3a71) | 5d |
 | Evio | Associate AI Software Engineer  | Remote, United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) | 5d |
 | Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | Lever | not_applied | [Apply](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | 5d |
-| Foundation Health | Software Engineer | Orlando, FL | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | 5d |
 
