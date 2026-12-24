@@ -73,7 +73,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -106,7 +106,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -117,7 +117,7 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -128,7 +128,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -139,17 +139,6 @@
     "source": "Ashby",
     "status": "not_applied",
     "url": "https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5",
-    "age": "1d",
-    "is_internship": false
-  },
-  {
-    "id": 610568,
-    "company": "Amazon",
-    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
-    "location": "Seattle, Washington, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10636036/apply",
     "age": "2d",
     "is_internship": false
   },
@@ -163,6 +152,17 @@
     "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
     "age": "2d",
     "is_internship": true
+  },
+  {
+    "id": 610568,
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+    "location": "Seattle, Washington, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10636036/apply",
+    "age": "2d",
+    "is_internship": false
   },
   {
     "id": 608921,
@@ -216,7 +216,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -227,7 +227,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -238,7 +238,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/pointclickcare/59f922cd-ec14-4c5d-8960-7013d5f1d298",
-    "age": "2d",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -282,17 +282,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 610469,
-    "company": "Medal",
-    "role": "Site Reliability / Infrastructure Engineer",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/site-reliability-infrastructure-engineer-at-medal-4443418070",
     "age": "5d",
     "is_internship": false
   },
@@ -304,17 +293,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 610457,
-    "company": "SynergisticIT",
-    "role": "Junior Level/ Entry Level Software Engineer (Remote)",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a",
     "age": "5d",
     "is_internship": false
   },
@@ -337,6 +315,28 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://talents.vaia.com/companies/synergisticit/wilmington/remote-java-frontend-developerjunior-level-284825335/",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 610469,
+    "company": "Medal",
+    "role": "Site Reliability / Infrastructure Engineer",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/site-reliability-infrastructure-engineer-at-medal-4443418070",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 610457,
+    "company": "SynergisticIT",
+    "role": "Junior Level/ Entry Level Software Engineer (Remote)",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a",
     "age": "5d",
     "is_internship": false
   },
@@ -414,7 +414,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167935570-copy-of-copy-of-remote-software-engineer",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -425,7 +425,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167932706-copy-of-remote-software-engineer",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -436,7 +436,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167904294-remote-software-test-engineer",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -447,7 +447,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167904179-front-end-developer",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -458,7 +458,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -469,7 +469,7 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -480,7 +480,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -502,17 +502,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.adzuna.com/details/6012333591",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 610460,
-    "company": "Synergistic IT",
-    "role": "Software Engineer (Entry Level)",
-    "location": "Gaithersburg, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jooble.org/jdp/5962939695503694586",
     "age": "6d",
     "is_internship": false
   },
@@ -550,17 +539,6 @@
     "is_internship": false
   },
   {
-    "id": 599826,
-    "company": "Copart",
-    "role": "Software Engineer Intern",
-    "location": "Dallas, TX - Headquarters",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
     "id": 610474,
     "company": "Meta",
     "role": "Software Engineer, Machine Learning - Full-time",
@@ -572,6 +550,17 @@
     "is_internship": false
   },
   {
+    "id": 599826,
+    "company": "Copart",
+    "role": "Software Engineer Intern",
+    "location": "Dallas, TX - Headquarters",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+    "age": "6d",
+    "is_internship": true
+  },
+  {
     "id": 599621,
     "company": "State of North Carolina",
     "role": "Software Engineer \u2013 EHRA",
@@ -579,6 +568,17 @@
     "source": "Workday",
     "status": "not_applied",
     "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 610460,
+    "company": "Synergistic IT",
+    "role": "Software Engineer (Entry Level)",
+    "location": "Gaithersburg, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jooble.org/jdp/5962939695503694586",
     "age": "6d",
     "is_internship": false
   },
@@ -623,28 +623,6 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 597391,
-    "company": "Palantir",
-    "role": "Software Engineer - Connectivity Platform and Product",
-    "location": "New York, NY",
-    "source": "Lever",
-    "status": "not_applied",
-    "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 597200,
-    "company": "Foundation Health",
-    "role": "Software Engineer",
-    "location": "Orlando, FL",
-    "source": "Ashby",
-    "status": "not_applied",
-    "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
     "age": "6d",
     "is_internship": false
   }
