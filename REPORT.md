@@ -1,6 +1,6 @@
 # Job Postings Report
 
-27 postings from the last 6 days.
+26 postings from the last 6 days.
 
 ## Internships (4)
 
@@ -11,7 +11,7 @@
 | Kodiak Robotics | Software Internships - General Application | Mountain View, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | 3d |
 | Copart | Software Engineering Intern | Dallas, TX - Headquarters | Workday | not_applied | [Apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) | 4d |
 
-## Full-Time (23)
+## Full-Time (22)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
@@ -37,5 +37,4 @@
 | PointClickCare | (US) Software Implementation Consultant II - Financial | Remote, USA | Lever | not_applied | [Apply](https://jobs.lever.co/pointclickcare/59f922cd-ec14-4c5d-8960-7013d5f1d298) | 3d |
 | Symbotic | Software Engineer - Platform | USA Wilmington,  MA - HQ | Workday | not_applied | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826) | 4d |
 | Epic | Entry-Level Software Developer | Cincinnati, Ohio, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/entry-level-software-developer-at-epic-4470042193) | 5d |
-| Playsaurus Inc. | LATAM - Backend Developer | Alameda, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395) | 5d |
 

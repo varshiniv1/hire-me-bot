@@ -154,17 +154,6 @@
     "is_internship": false
   },
   {
-    "id": 610568,
-    "company": "Amazon",
-    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
-    "location": "Seattle, Washington, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10636036/apply",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
     "id": 610470,
     "company": "BAE Systems",
     "role": "Cyber Security Software Developer Internship",
@@ -174,6 +163,17 @@
     "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
     "age": "3d",
     "is_internship": true
+  },
+  {
+    "id": 610568,
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+    "location": "Seattle, Washington, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10636036/apply",
+    "age": "3d",
+    "is_internship": false
   },
   {
     "id": 608921,
@@ -293,7 +293,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/latam-backend-developer-at-playsaurus-inc-4502585395",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -469,28 +469,6 @@
     "source": "SmartRecruiters",
     "status": "not_applied",
     "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167899085-software-support-representative",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 600080,
-    "company": "Jobs for Humanity",
-    "role": "Remote Software Engineer",
-    "location": "Denver, CO, us",
-    "source": "SmartRecruiters",
-    "status": "not_applied",
-    "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 599963,
-    "company": "GitLab",
-    "role": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
-    "location": "Remote, Canada; Remote, United States",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
     "age": "6d",
     "is_internship": false
   }
