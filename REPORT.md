@@ -15,7 +15,7 @@
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
-| Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/otter/jobs/8584382002) | 0d |
+| Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/otter/jobs/8584382002) | 1d |
 | Amazon | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10637561/apply) | 1d |
 | Aledade | Software Engineer II-  Front End | Remote, United States | Lever | not_applied | [Apply](https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940) | 1d |
 | Aledade | Software Engineer II- Backend/Data | Remote, United States | Lever | not_applied | [Apply](https://jobs.lever.co/aledade/04cb61d8-73b6-4d9d-bb32-3c93c5f33142) | 1d |
@@ -23,7 +23,7 @@
 | Standard Subsea | Software Engineer, Simulation | El Segundo, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122) | 1d |
 | Standard Subsea | Software Engineer, Robotics | El Segundo, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/standardsubsea/6327e679-043f-4ab3-808d-d7e478fbeed3) | 1d |
 | MrBeast | Software Engineer, Data | San Mateo, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004) | 1d |
-| Chime | Software Engineer, Membership Experience | San Francisco, CA, USA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | 1d |
+| Chime | Software Engineer, Membership Experience | San Francisco, CA, USA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | 2d |
 | TRM Labs | Software Engineer, Marketing AI & Automation | United States | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701) | 2d |
 | Mudflap | Software Engineer, Ruby on Rails | San Francisco, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce) | 2d |
 | QuEra Computing | QPU Software Engineer | Boston, MA, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008) | 2d |

@@ -7,7 +7,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/otter/jobs/8584382002",
-    "age": "0d",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -95,7 +95,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -253,17 +253,6 @@
     "is_internship": false
   },
   {
-    "id": 608390,
-    "company": "Copart",
-    "role": "Software Engineering Intern",
-    "location": "Dallas, TX - Headquarters",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
-    "age": "4d",
-    "is_internship": true
-  },
-  {
     "id": 608909,
     "company": "Symbotic",
     "role": "Software Engineer - Platform",
@@ -273,6 +262,17 @@
     "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826",
     "age": "4d",
     "is_internship": false
+  },
+  {
+    "id": 608390,
+    "company": "Copart",
+    "role": "Software Engineering Intern",
+    "location": "Dallas, TX - Headquarters",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
+    "age": "4d",
+    "is_internship": true
   },
   {
     "id": 610462,
@@ -297,17 +297,6 @@
     "is_internship": false
   },
   {
-    "id": 610469,
-    "company": "Medal",
-    "role": "Site Reliability / Infrastructure Engineer",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/site-reliability-infrastructure-engineer-at-medal-4443418070",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
     "id": 610457,
     "company": "SynergisticIT",
     "role": "Junior Level/ Entry Level Software Engineer (Remote)",
@@ -315,17 +304,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://bebee.com/us/jobs/junior-level-entry-level-software-engineer-remote-synergisticit-washington--lensa-7428_5b63c5a1edf28c1cd08ec1c56dc681c19a68ab198d25458aac387024d4c40e6a",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 610468,
-    "company": "David Sung Lee Corporation",
-    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
-    "location": "Hoffman Estates, Illinois, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
     "age": "6d",
     "is_internship": false
   },
@@ -348,6 +326,28 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://talents.vaia.com/companies/synergisticit/wilmington/remote-java-frontend-developerjunior-level-284825335/",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 610469,
+    "company": "Medal",
+    "role": "Site Reliability / Infrastructure Engineer",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/site-reliability-infrastructure-engineer-at-medal-4443418070",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 610468,
+    "company": "David Sung Lee Corporation",
+    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
+    "location": "Hoffman Estates, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
     "age": "6d",
     "is_internship": false
   },
@@ -491,17 +491,6 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 599567,
-    "company": "Robinhood",
-    "role": "Software Engineer, Developer Infrastructure ",
-    "location": "Menlo Park, CA",
-    "source": "Greenhouse",
-    "status": "not_applied",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
     "age": "6d",
     "is_internship": false
   }
