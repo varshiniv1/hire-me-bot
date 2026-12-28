@@ -1,6 +1,6 @@
 [
   {
-    "id": 617616,
+    "id": 617617,
     "company": "BAE Systems",
     "role": "Cyber Security Software Developer Internship",
     "location": "Falls Church, Virginia, USA",
@@ -11,7 +11,7 @@
     "is_internship": true
   },
   {
-    "id": 617617,
+    "id": 617616,
     "company": "BAE Systems",
     "role": "Cyber Security Software Developer Internship",
     "location": "Falls Church, Virginia, USA",
@@ -33,17 +33,6 @@
     "is_internship": false
   },
   {
-    "id": 617620,
-    "company": "Jobverse.io",
-    "role": "Software Engineering, Agentic AI",
-    "location": "Sunnyvale, Texas, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/software-engineering-agentic-ai-at-jobverse-io-4506168806",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
     "id": 615544,
     "company": "Amazon",
     "role": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
@@ -51,6 +40,17 @@
     "source": "amazon",
     "status": "not_applied",
     "url": "https://account.amazon.jobs/jobs/10637561/apply",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 617620,
+    "company": "Jobverse.io",
+    "role": "Software Engineering, Agentic AI",
+    "location": "Sunnyvale, Texas, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/software-engineering-agentic-ai-at-jobverse-io-4506168806",
     "age": "4d",
     "is_internship": false
   },
@@ -132,26 +132,26 @@
     "is_internship": false
   },
   {
-    "id": 617619,
-    "company": "Study.com",
-    "role": "Associate Software Engineer (New Grad)",
-    "location": "Mountain View, California, USA",
+    "id": 617608,
+    "company": "Synergistic IT",
+    "role": "Entry Level Software Engineer",
+    "location": "Spokane, Washington, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578",
+    "url": "https://jooble.org/jdp/-5101573626325495778",
     "age": "5d",
     "is_internship": false
   },
   {
-    "id": 613208,
-    "company": "SPS Commerce",
-    "role": "Software Engineer Intern",
-    "location": "US MN Minneapolis Office",
-    "source": "Workday",
+    "id": 617615,
+    "company": "Leidos",
+    "role": "Site Reliability Engineer",
+    "location": "Dranesville, Virginia, USA",
+    "source": "JSearch",
     "status": "not_applied",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+    "url": "https://jobs.womenforhire.com/job/usa/dranesville-va/site-reliability-engineer-423819/",
     "age": "5d",
-    "is_internship": true
+    "is_internship": false
   },
   {
     "id": 617610,
@@ -176,24 +176,24 @@
     "is_internship": false
   },
   {
-    "id": 617608,
-    "company": "Synergistic IT",
-    "role": "Entry Level Software Engineer",
-    "location": "Spokane, Washington, USA",
-    "source": "JSearch",
+    "id": 613208,
+    "company": "SPS Commerce",
+    "role": "Software Engineer Intern",
+    "location": "US MN Minneapolis Office",
+    "source": "Workday",
     "status": "not_applied",
-    "url": "https://jooble.org/jdp/-5101573626325495778",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
     "age": "5d",
-    "is_internship": false
+    "is_internship": true
   },
   {
-    "id": 617615,
-    "company": "Leidos",
-    "role": "Site Reliability Engineer",
-    "location": "Dranesville, Virginia, USA",
+    "id": 617619,
+    "company": "Study.com",
+    "role": "Associate Software Engineer (New Grad)",
+    "location": "Mountain View, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://jobs.womenforhire.com/job/usa/dranesville-va/site-reliability-engineer-423819/",
+    "url": "https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578",
     "age": "5d",
     "is_internship": false
   },
@@ -253,17 +253,6 @@
     "is_internship": false
   },
   {
-    "id": 617618,
-    "company": "Rigel",
-    "role": "Software Engineering Intern; American University",
-    "location": "Washington, District of Columbia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.learn4good.com/jobs/washington/district-of-columbia/software_development/5737032203/e/",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
     "id": 617624,
     "company": "Meta",
     "role": "Software Engineer, Full Stack - Ads Infra and Ranking",
@@ -273,6 +262,17 @@
     "url": "https://www.metacareers.com/profile/job_details/3421177881408026/",
     "age": "6d",
     "is_internship": false
+  },
+  {
+    "id": 617618,
+    "company": "Rigel",
+    "role": "Software Engineering Intern; American University",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.learn4good.com/jobs/washington/district-of-columbia/software_development/5737032203/e/",
+    "age": "6d",
+    "is_internship": true
   },
   {
     "id": 610470,
@@ -348,17 +348,6 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 613202,
-    "company": "PointClickCare",
-    "role": "(US) Software Implementation Consultant II - Financial",
-    "location": "Remote, USA",
-    "source": "Lever",
-    "status": "not_applied",
-    "url": "https://jobs.lever.co/pointclickcare/59f922cd-ec14-4c5d-8960-7013d5f1d298",
     "age": "6d",
     "is_internship": false
   }
