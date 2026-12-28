@@ -1,16 +1,5 @@
 [
   {
-    "id": 617617,
-    "company": "BAE Systems",
-    "role": "Cyber Security Software Developer Internship",
-    "location": "Falls Church, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
-    "age": "2d",
-    "is_internship": true
-  },
-  {
     "id": 617616,
     "company": "BAE Systems",
     "role": "Cyber Security Software Developer Internship",
@@ -18,7 +7,18 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
-    "age": "2d",
+    "age": "3d",
+    "is_internship": true
+  },
+  {
+    "id": 617617,
+    "company": "BAE Systems",
+    "role": "Cyber Security Software Developer Internship",
+    "location": "Falls Church, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
+    "age": "3d",
     "is_internship": true
   },
   {
@@ -29,18 +29,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/otter/jobs/8584382002",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 615544,
-    "company": "Amazon",
-    "role": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
-    "location": "Seattle, Washington, USA",
-    "source": "amazon",
-    "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10637561/apply",
-    "age": "3d",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -51,7 +40,18 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/software-engineering-agentic-ai-at-jobverse-io-4506168806",
-    "age": "3d",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 615544,
+    "company": "Amazon",
+    "role": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+    "location": "Seattle, Washington, USA",
+    "source": "amazon",
+    "status": "not_applied",
+    "url": "https://account.amazon.jobs/jobs/10637561/apply",
+    "age": "4d",
     "is_internship": false
   },
   {
@@ -128,40 +128,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 617608,
-    "company": "Synergistic IT",
-    "role": "Entry Level Software Engineer",
-    "location": "Spokane, Washington, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jooble.org/jdp/-5101573626325495778",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 613208,
-    "company": "SPS Commerce",
-    "role": "Software Engineer Intern",
-    "location": "US MN Minneapolis Office",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-    "age": "4d",
-    "is_internship": true
-  },
-  {
-    "id": 617610,
-    "company": "Apex Informatics",
-    "role": "Front End Developer",
-    "location": "Mountain View, California, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -172,18 +139,29 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578",
-    "age": "4d",
+    "age": "5d",
     "is_internship": false
   },
   {
-    "id": 617615,
-    "company": "Leidos",
-    "role": "Site Reliability Engineer",
-    "location": "Dranesville, Virginia, USA",
+    "id": 613208,
+    "company": "SPS Commerce",
+    "role": "Software Engineer Intern",
+    "location": "US MN Minneapolis Office",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+    "age": "5d",
+    "is_internship": true
+  },
+  {
+    "id": 617610,
+    "company": "Apex Informatics",
+    "role": "Front End Developer",
+    "location": "Mountain View, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://jobs.womenforhire.com/job/usa/dranesville-va/site-reliability-engineer-423819/",
-    "age": "4d",
+    "url": "https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -194,7 +172,29 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578",
-    "age": "4d",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 617608,
+    "company": "Synergistic IT",
+    "role": "Entry Level Software Engineer",
+    "location": "Spokane, Washington, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jooble.org/jdp/-5101573626325495778",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
+    "id": 617615,
+    "company": "Leidos",
+    "role": "Site Reliability Engineer",
+    "location": "Dranesville, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.womenforhire.com/job/usa/dranesville-va/site-reliability-engineer-423819/",
+    "age": "5d",
     "is_internship": false
   },
   {
@@ -242,15 +242,15 @@
     "is_internship": false
   },
   {
-    "id": 610470,
-    "company": "BAE Systems",
-    "role": "Cyber Security Software Developer Internship",
-    "location": "Falls Church, Virginia, USA",
-    "source": "JSearch",
+    "id": 610568,
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+    "location": "Seattle, Washington, USA",
+    "source": "amazon",
     "status": "not_applied",
-    "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
-    "age": "5d",
-    "is_internship": true
+    "url": "https://account.amazon.jobs/jobs/10636036/apply",
+    "age": "6d",
+    "is_internship": false
   },
   {
     "id": 617618,
@@ -260,7 +260,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.learn4good.com/jobs/washington/district-of-columbia/software_development/5737032203/e/",
-    "age": "5d",
+    "age": "6d",
     "is_internship": true
   },
   {
@@ -271,19 +271,19 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.metacareers.com/profile/job_details/3421177881408026/",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
-    "id": 610568,
-    "company": "Amazon",
-    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
-    "location": "Seattle, Washington, USA",
-    "source": "amazon",
+    "id": 610470,
+    "company": "BAE Systems",
+    "role": "Cyber Security Software Developer Internship",
+    "location": "Falls Church, Virginia, USA",
+    "source": "JSearch",
     "status": "not_applied",
-    "url": "https://account.amazon.jobs/jobs/10636036/apply",
-    "age": "5d",
-    "is_internship": false
+    "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
+    "age": "6d",
+    "is_internship": true
   },
   {
     "id": 608921,
@@ -293,7 +293,7 @@
     "source": "Greenhouse",
     "status": "not_applied",
     "url": "https://job-boards.greenhouse.io/tubitv/jobs/8507265",
-    "age": "5d",
+    "age": "6d",
     "is_internship": false
   },
   {
@@ -359,61 +359,6 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/pointclickcare/59f922cd-ec14-4c5d-8960-7013d5f1d298",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 608909,
-    "company": "Symbotic",
-    "role": "Software Engineer - Platform",
-    "location": "USA Wilmington,  MA - HQ",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 617609,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "New Pine Creek, Oregon, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.careerbuilder.com/job-details/front-end-entry-level-lakeview-or--7e525868-e643-4282-8922-21d0fb86a753",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 608390,
-    "company": "Copart",
-    "role": "Software Engineering Intern",
-    "location": "Dallas, TX - Headquarters",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
-    "age": "6d",
-    "is_internship": true
-  },
-  {
-    "id": 617611,
-    "company": "Transcend IT Solutions",
-    "role": "Frontend Engineer at Irving TX/ Chicago IL - Onsite",
-    "location": "Irving, Texas, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/transcend-it-solutions/Job/Frontend-Engineer-at-Irving-TX-Chicago-IL-Onsite/-in-Irving,TX?jid=713549e499bbc88f",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 617612,
-    "company": "Rootshell Enterprise Technologies, Inc.",
-    "role": "JavaScript Front-End Developer",
-    "location": "Tallahassee, Florida, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Rootshell-Enterprise-Technologies/Job/JavaScript-Front-End-Developer/-in-Tallahassee,FL?jid=88cefe94c6337c92",
     "age": "6d",
     "is_internship": false
   }

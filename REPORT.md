@@ -1,41 +1,36 @@
 # Job Postings Report
 
-27 postings from the last 6 days.
+22 postings from the last 6 days.
 
-## Internships (5)
-
-| Company | Role | Location | Source | Status | Application | Age |
-|---|---|---|---|---|---|---|
-| BAE Systems | Cyber Security Software Developer Internship | Falls Church, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship) | 2d |
-| BAE Systems | Cyber Security Software Developer Internship | Falls Church, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship) | 2d |
-| SPS Commerce | Software Engineer Intern | US MN Minneapolis Office | Workday | not_applied | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) | 4d |
-| Rigel | Software Engineering Intern; American University | Washington, District of Columbia, USA | JSearch | not_applied | [Apply](https://www.learn4good.com/jobs/washington/district-of-columbia/software_development/5737032203/e/) | 5d |
-| BAE Systems | Cyber Security Software Developer Internship | Falls Church, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship) | 5d |
-
-## Full-Time (22)
+## Internships (3)
 
 | Company | Role | Location | Source | Status | Application | Age |
 |---|---|---|---|---|---|---|
-| Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/otter/jobs/8584382002) | 3d |
-| Jobverse.io | Software Engineering, Agentic AI | Sunnyvale, Texas, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/software-engineering-agentic-ai-at-jobverse-io-4506168806) | 3d |
-| Amazon | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10637561/apply) | 3d |
+| BAE Systems | Cyber Security Software Developer Internship | Falls Church, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship) | 3d |
+| BAE Systems | Cyber Security Software Developer Internship | Falls Church, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship) | 3d |
+| SPS Commerce | Software Engineer Intern | US MN Minneapolis Office | Workday | not_applied | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) | 5d |
+
+## Full-Time (19)
+
+| Company | Role | Location | Source | Status | Application | Age |
+|---|---|---|---|---|---|---|
+| Otter | Software Engineer - Customer Lifecycle | Mountain View, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/otter/jobs/8584382002) | 4d |
+| Jobverse.io | Software Engineering, Agentic AI | Sunnyvale, Texas, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/software-engineering-agentic-ai-at-jobverse-io-4506168806) | 4d |
+| Amazon | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10637561/apply) | 4d |
 | Aledade | Software Engineer II-  Front End | Remote, United States | Lever | not_applied | [Apply](https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940) | 4d |
 | Aledade | Software Engineer II- Backend/Data | Remote, United States | Lever | not_applied | [Apply](https://jobs.lever.co/aledade/04cb61d8-73b6-4d9d-bb32-3c93c5f33142) | 4d |
 | Standard Subsea | Software Engineer, Perception | El Segundo, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/standardsubsea/4e8649ba-59ac-4e13-9553-16290ba4d431) | 4d |
 | Standard Subsea | Software Engineer, Simulation | El Segundo, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122) | 4d |
 | Standard Subsea | Software Engineer, Robotics | El Segundo, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/standardsubsea/6327e679-043f-4ab3-808d-d7e478fbeed3) | 4d |
 | MrBeast | Software Engineer, Data | San Mateo, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004) | 4d |
-| Chime | Software Engineer, Membership Experience | San Francisco, CA, USA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | 4d |
-| Synergistic IT | Entry Level Software Engineer | Spokane, Washington, USA | JSearch | not_applied | [Apply](https://jooble.org/jdp/-5101573626325495778) | 4d |
-| Apex Informatics | Front End Developer | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875) | 4d |
-| Study.com | Associate Software Engineer (New Grad) | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578) | 4d |
-| Leidos | Site Reliability Engineer | Dranesville, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/dranesville-va/site-reliability-engineer-423819/) | 4d |
-| Study.com | Associate Software Engineer (New Grad) | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578) | 4d |
+| Chime | Software Engineer, Membership Experience | San Francisco, CA, USA | Greenhouse | not_applied | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | 5d |
+| Study.com | Associate Software Engineer (New Grad) | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578) | 5d |
+| Synergistic IT | Entry Level Software Engineer | Spokane, Washington, USA | JSearch | not_applied | [Apply](https://jooble.org/jdp/-5101573626325495778) | 5d |
+| Study.com | Associate Software Engineer (New Grad) | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/associate-software-engineer-new-grad-at-study-com-4468020578) | 5d |
+| Leidos | Site Reliability Engineer | Dranesville, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/dranesville-va/site-reliability-engineer-423819/) | 5d |
+| Apex Informatics | Front End Developer | Mountain View, California, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/Apex-Informatics/Job/Front-End-Developer/-in-Mountain-View,CA?jid=bbe453029d921875) | 5d |
 | TRM Labs | Software Engineer, Marketing AI & Automation | United States | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701) | 5d |
 | Mudflap | Software Engineer, Ruby on Rails | San Francisco, CA | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce) | 5d |
 | QuEra Computing | QPU Software Engineer | Boston, MA, USA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008) | 5d |
 | FluidStack | Security Software Engineer, Detection & Response | Austin, TX | Ashby | not_applied | [Apply](https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5) | 5d |
-| Meta | Software Engineer, Full Stack - Ads Infra and Ranking | Menlo Park, California, USA | JSearch | not_applied | [Apply](https://www.metacareers.com/profile/job_details/3421177881408026/) | 5d |
-| Amazon | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, Washington, USA | amazon | not_applied | [Apply](https://account.amazon.jobs/jobs/10636036/apply) | 5d |
-| Tubi | Software Developer | USA - Remote | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/tubitv/jobs/8507265) | 5d |
 
