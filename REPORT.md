@@ -21,7 +21,7 @@
 |---|---|---|---|---|---|---|
 | Fervo Energy | Software Engineer, Enterprise Applications | Oakland, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4570121009) | 0d |
 | Verkada | Backend Engineer - Intercom  | San Mateo, CA United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | 0d |
-| Albertsons | Front End Entry Level | Hidden Meadows, California, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/hidden-meadows-ca/front-end-entry-level-199383/) | 0d |
+| Albertsons | Front End Entry Level | Hidden Meadows, California, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/hidden-meadows-ca/front-end-entry-level-199383/) | 1d |
 | Safeway | Front End Entry Level | Virginia, USA | JSearch | not_applied | [Apply](https://www.simplyhired.com/job/lN0CpSxbnc79siYfC24PO6u8fujcdcfU4SKgAQYIJgqdBRfrazR4Yg) | 1d |
 | Leidos | Site Reliability Engineer | Arcola, Virginia, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/arcola-va/site-reliability-engineer-674479/) | 2d |
 | Albertsons Companies | Front End Entry Level | California, USA | JSearch | not_applied | [Apply](https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-01899100--techmap_us_eofd.fa.us6_806296) | 3d |
