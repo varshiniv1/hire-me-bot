@@ -18,7 +18,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
-    "age": "0d",
+    "age": "1d",
     "is_internship": true
   },
   {
@@ -33,13 +33,13 @@
     "is_internship": true
   },
   {
-    "id": 630278,
+    "id": 630280,
     "company": "Meta",
-    "role": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
-    "location": "Sunnyvale, California, USA",
+    "role": "Software Engineer (Technical Leadership) - Machine Learning",
+    "location": "Phoenix, Arizona, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/2476525999792397/",
+    "url": "https://metacareers.dejobs.org/9C1BAC8CE87D437FBE09D5D2848935CD25/",
     "age": "2d",
     "is_internship": false
   },
@@ -55,24 +55,24 @@
     "is_internship": false
   },
   {
-    "id": 630275,
-    "company": "SpaceX",
-    "role": "New Grad Space Security Software Engineer",
-    "location": "Bakersfield, California, USA",
+    "id": 630278,
+    "company": "Meta",
+    "role": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+    "location": "Sunnyvale, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.learn4good.com/jobs/bakersfield/california/software_development/5766572310/e/",
+    "url": "https://www.metacareers.com/profile/job_details/2476525999792397/",
     "age": "2d",
     "is_internship": false
   },
   {
-    "id": 630280,
-    "company": "Meta",
-    "role": "Software Engineer (Technical Leadership) - Machine Learning",
-    "location": "Phoenix, Arizona, USA",
+    "id": 630266,
+    "company": "R3 Technology Inc",
+    "role": "Jr Fullstack Developer (Domain: Govt)",
+    "location": "Houston, Texas, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://metacareers.dejobs.org/9C1BAC8CE87D437FBE09D5D2848935CD25/",
+    "url": "https://www.linkedin.com/jobs/view/jr-fullstack-developer-domain-govt-at-r3-technology-inc-4505306887",
     "age": "2d",
     "is_internship": false
   },
@@ -86,6 +86,28 @@
     "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
     "age": "2d",
     "is_internship": true
+  },
+  {
+    "id": 630265,
+    "company": "David Sung Lee Corporation",
+    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
+    "location": "Hoffman Estates, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 630275,
+    "company": "SpaceX",
+    "role": "New Grad Space Security Software Engineer",
+    "location": "Bakersfield, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.learn4good.com/jobs/bakersfield/california/software_development/5766572310/e/",
+    "age": "2d",
+    "is_internship": false
   },
   {
     "id": 630272,
@@ -106,28 +128,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/site-reliability-engineer-at-tri-com-consulting-group-4506278092",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
-    "id": 630266,
-    "company": "R3 Technology Inc",
-    "role": "Jr Fullstack Developer (Domain: Govt)",
-    "location": "Houston, Texas, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/jr-fullstack-developer-domain-govt-at-r3-technology-inc-4505306887",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
-    "id": 630265,
-    "company": "David Sung Lee Corporation",
-    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
-    "location": "Hoffman Estates, Illinois, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
     "age": "2d",
     "is_internship": false
   },
@@ -220,17 +220,6 @@
     "is_internship": true
   },
   {
-    "id": 630257,
-    "company": "StubHub",
-    "role": "Software Engineer I (New Grad) - Consumer Experience",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
     "id": 630261,
     "company": "Business Centric Technology",
     "role": "Junior Full-Stack Developer",
@@ -286,14 +275,14 @@
     "is_internship": false
   },
   {
-    "id": 623955,
-    "company": "Leidos",
-    "role": "Site Reliability Engineer",
-    "location": "Arcola, Virginia, USA",
+    "id": 630257,
+    "company": "StubHub",
+    "role": "Software Engineer I (New Grad) - Consumer Experience",
+    "location": "New York, New York, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://jobs.womenforhire.com/job/usa/arcola-va/site-reliability-engineer-674479/",
-    "age": "4d",
+    "url": "https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038",
+    "age": "3d",
     "is_internship": false
   },
   {
@@ -304,17 +293,6 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://jobs.womenforhire.com/job/usa/arcola-va/site-reliability-engineer-674479/",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 630264,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Sebec, Maine, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-me--8ba6f058-6879-4ff1-b7dd-0c0eca11c9b1",
     "age": "4d",
     "is_internship": false
   },
@@ -330,13 +308,35 @@
     "is_internship": true
   },
   {
-    "id": 623949,
-    "company": "Albertsons Companies",
+    "id": 630264,
+    "company": "Albertsons Companies Inc",
     "role": "Front End Entry Level",
-    "location": "California, USA",
+    "location": "Sebec, Maine, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-01899100--techmap_us_eofd.fa.us6_806296",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-me--8ba6f058-6879-4ff1-b7dd-0c0eca11c9b1",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 623955,
+    "company": "Leidos",
+    "role": "Site Reliability Engineer",
+    "location": "Arcola, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://jobs.womenforhire.com/job/usa/arcola-va/site-reliability-engineer-674479/",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 623950,
+    "company": "Jobcase",
+    "role": "Front End Entry Level",
+    "location": "Capeville, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.resume-library.com/job/269352764/front-end-entry-level",
     "age": "5d",
     "is_internship": false
   },
@@ -352,6 +352,17 @@
     "is_internship": false
   },
   {
+    "id": 623949,
+    "company": "Albertsons Companies",
+    "role": "Front End Entry Level",
+    "location": "California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-01899100--techmap_us_eofd.fa.us6_806296",
+    "age": "5d",
+    "is_internship": false
+  },
+  {
     "id": 623958,
     "company": "Palantir",
     "role": "Defense Tech Software Engineer Intern \u2014 Mission-Critical Impact",
@@ -363,46 +374,13 @@
     "is_internship": true
   },
   {
-    "id": 623950,
-    "company": "Jobcase",
-    "role": "Front End Entry Level",
-    "location": "Capeville, Virginia, USA",
+    "id": 630259,
+    "company": "NexSphere",
+    "role": "Junior Java Software Engineer \u2013 GliaCell Technologies - Remote \u2013 USA only (HQ: Annapolis Junction, Maryland) - remote / full-time",
+    "location": "Annapolis, Maryland, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.resume-library.com/job/269352764/front-end-entry-level",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
-    "id": 630258,
-    "company": "Synergistic IT",
-    "role": "Junior Data Scientist/Entry level software developer",
-    "location": "Arlington, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jooble.org/jdp/135702332553085311",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 630260,
-    "company": "Murialdo S.A.",
-    "role": "Software Engineer(Entry-Level) at Murialdo S.A. United States",
-    "location": "Rockville, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://brownnotary.com/vacancy/job/software-engineer-entry-level-at-murialdo-s-a-united-states-cDRKMWN3SWZjTFdJM011NkN6eUIwekhyTWc9PQ==",
-    "age": "6d",
-    "is_internship": false
-  },
-  {
-    "id": 630276,
-    "company": "QuantMinds, LLC",
-    "role": "New Grad Software Engineer, Mission-Critical Data Products",
-    "location": "Spokane, Washington, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.learn4good.com/jobs/spokane/washington/software_development/5752626699/e/",
+    "url": "https://www.linkedin.com/jobs/view/junior-java-software-engineer-%E2%80%93-gliacell-technologies-remote-%E2%80%93-usa-only-hq-annapolis-junction-maryland-remote-full-time-at-nexsphere-4505284185",
     "age": "6d",
     "is_internship": false
   },
@@ -440,24 +418,35 @@
     "is_internship": false
   },
   {
-    "id": 630256,
-    "company": "NexSphere",
-    "role": "Junior Java Software Engineer \u2013 GliaCell Technologies - Remote \u2013 USA only (HQ: Annapolis Junction, Maryland) - remote / full-time",
-    "location": "Annapolis, Maryland, USA",
+    "id": 630276,
+    "company": "QuantMinds, LLC",
+    "role": "New Grad Software Engineer, Mission-Critical Data Products",
+    "location": "Spokane, Washington, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-java-software-engineer-%E2%80%93-gliacell-technologies-remote-%E2%80%93-usa-only-hq-annapolis-junction-maryland-remote-full-time-at-nexsphere-4505284185",
+    "url": "https://www.learn4good.com/jobs/spokane/washington/software_development/5752626699/e/",
     "age": "6d",
     "is_internship": false
   },
   {
-    "id": 630259,
-    "company": "NexSphere",
-    "role": "Junior Java Software Engineer \u2013 GliaCell Technologies - Remote \u2013 USA only (HQ: Annapolis Junction, Maryland) - remote / full-time",
-    "location": "Annapolis, Maryland, USA",
+    "id": 630258,
+    "company": "Synergistic IT",
+    "role": "Junior Data Scientist/Entry level software developer",
+    "location": "Arlington, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-java-software-engineer-%E2%80%93-gliacell-technologies-remote-%E2%80%93-usa-only-hq-annapolis-junction-maryland-remote-full-time-at-nexsphere-4505284185",
+    "url": "https://jooble.org/jdp/135702332553085311",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 630260,
+    "company": "Murialdo S.A.",
+    "role": "Software Engineer(Entry-Level) at Murialdo S.A. United States",
+    "location": "Rockville, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://brownnotary.com/vacancy/job/software-engineer-entry-level-at-murialdo-s-a-united-states-cDRKMWN3SWZjTFdJM011NkN6eUIwekhyTWc9PQ==",
     "age": "6d",
     "is_internship": false
   },
@@ -491,6 +480,17 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://brownnotary.com/vacancy/job/software-engineer-entry-level-at-murialdo-s-a-united-states-cDRKMWN3SWZjTFdJM011NkN6eUIwekhyTWc9PQ==",
+    "age": "6d",
+    "is_internship": false
+  },
+  {
+    "id": 630256,
+    "company": "NexSphere",
+    "role": "Junior Java Software Engineer \u2013 GliaCell Technologies - Remote \u2013 USA only (HQ: Annapolis Junction, Maryland) - remote / full-time",
+    "location": "Annapolis, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.linkedin.com/jobs/view/junior-java-software-engineer-%E2%80%93-gliacell-technologies-remote-%E2%80%93-usa-only-hq-annapolis-junction-maryland-remote-full-time-at-nexsphere-4505284185",
     "age": "6d",
     "is_internship": false
   },
