@@ -1,16 +1,5 @@
 [
   {
-    "id": 632369,
-    "company": "SynergisticIT",
-    "role": "Entry level front end developer",
-    "location": "Safford, Arizona, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/entry-level-front-end-developer-synergisticit-safford--ss-us-1068qxy",
-    "age": "0d",
-    "is_internship": false
-  },
-  {
     "id": 632365,
     "company": "SynergisticIT",
     "role": "Software Engineer \u2013 Entry Level (Java/Data Science)",
@@ -18,7 +7,18 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://bebee.com/us/jobs/software-engineer-entry-level-java-data-science-synergisticit-ann-arbor--ss-us-148takt",
-    "age": "0d",
+    "age": "1d",
+    "is_internship": false
+  },
+  {
+    "id": 632369,
+    "company": "SynergisticIT",
+    "role": "Entry level front end developer",
+    "location": "Safford, Arizona, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/entry-level-front-end-developer-synergisticit-safford--ss-us-1068qxy",
+    "age": "1d",
     "is_internship": false
   },
   {
@@ -73,7 +73,7 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.learn4good.com/jobs/houston/texas/software_development/5768449931/e/",
-    "age": "1d",
+    "age": "2d",
     "is_internship": false
   },
   {
@@ -84,28 +84,17 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
-    "age": "1d",
+    "age": "2d",
     "is_internship": true
   },
   {
-    "id": 632368,
-    "company": "Benda Infotech LLP",
-    "role": "React Front-End Engineer Entry Level",
-    "location": "Adelanto, California, USA",
+    "id": 632381,
+    "company": "Aurelian",
+    "role": "Software Engineer; New Grad",
+    "location": "Houston, Texas, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://us.trabajo.org/job-5381-813b39ca87353742077515c0162d72ed",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
-    "id": 632367,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Catheys Valley, California, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-ca--64e3e7d9-0ae8-4be8-bd48-003fc68327a5",
+    "url": "https://www.learn4good.com/jobs/houston/texas/software_development/5771007931/e/",
     "age": "2d",
     "is_internship": false
   },
@@ -132,24 +121,13 @@
     "is_internship": false
   },
   {
-    "id": 632381,
-    "company": "Aurelian",
-    "role": "Software Engineer; New Grad",
-    "location": "Houston, Texas, USA",
+    "id": 632368,
+    "company": "Benda Infotech LLP",
+    "role": "React Front-End Engineer Entry Level",
+    "location": "Adelanto, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.learn4good.com/jobs/houston/texas/software_development/5771007931/e/",
-    "age": "2d",
-    "is_internship": false
-  },
-  {
-    "id": 632375,
-    "company": "SZNS Solutions",
-    "role": "Hybrid Junior Full-Stack Engineer",
-    "location": "Reston, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://us.trabajo.org/job-5381-dedad28e50703a6095252e66712dd55d",
+    "url": "https://us.trabajo.org/job-5381-813b39ca87353742077515c0162d72ed",
     "age": "2d",
     "is_internship": false
   },
@@ -165,6 +143,28 @@
     "is_internship": false
   },
   {
+    "id": 632375,
+    "company": "SZNS Solutions",
+    "role": "Hybrid Junior Full-Stack Engineer",
+    "location": "Reston, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://us.trabajo.org/job-5381-dedad28e50703a6095252e66712dd55d",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
+    "id": 632367,
+    "company": "Albertsons Companies Inc",
+    "role": "Front End Entry Level",
+    "location": "Catheys Valley, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-ca--64e3e7d9-0ae8-4be8-bd48-003fc68327a5",
+    "age": "2d",
+    "is_internship": false
+  },
+  {
     "id": 626756,
     "company": "Woven",
     "role": "Software Engineer, Tooling (Internship)",
@@ -176,13 +176,57 @@
     "is_internship": true
   },
   {
-    "id": 630280,
+    "id": 632384,
     "company": "Meta",
-    "role": "Software Engineer (Technical Leadership) - Machine Learning",
-    "location": "Phoenix, Arizona, USA",
+    "role": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+    "location": "Sunnyvale, California, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://metacareers.dejobs.org/9C1BAC8CE87D437FBE09D5D2848935CD25/",
+    "url": "https://www.metacareers.com/profile/job_details/2476525999792397/",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 632377,
+    "company": "Johns Hopkins University Applied Physics Laboratory LLC",
+    "role": "Defense Tech Software Engineering Intern \u2014 Mission Prototypes",
+    "location": "Laurel, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://talents.vaia.com/companies/johns-hopkins-university-applied-physics-laboratory-llc/laurel/defense-tech-software-engineering-intern-mission-prototypes-287769663/",
+    "age": "3d",
+    "is_internship": true
+  },
+  {
+    "id": 632379,
+    "company": "Johns Hopkins University Applied Physics Laboratory LLC",
+    "role": "Defense Tech Software Engineering Intern \u2014 Mission Prototypes",
+    "location": "Laurel, Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://talents.vaia.com/companies/johns-hopkins-university-applied-physics-laboratory-llc/laurel/defense-tech-software-engineering-intern-mission-prototypes-287769663/",
+    "age": "3d",
+    "is_internship": true
+  },
+  {
+    "id": 632089,
+    "company": "PayPal",
+    "role": "Software Engineer, iOS",
+    "location": "New York City, New York, United States of America",
+    "source": "Workday",
+    "status": "not_applied",
+    "url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 630265,
+    "company": "David Sung Lee Corporation",
+    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
+    "location": "Hoffman Estates, Illinois, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
     "age": "3d",
     "is_internship": false
   },
@@ -205,6 +249,28 @@
     "source": "JSearch",
     "status": "not_applied",
     "url": "https://www.linkedin.com/jobs/view/jr-fullstack-developer-domain-govt-at-r3-technology-inc-4505306887",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 630277,
+    "company": "Meta",
+    "role": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+    "location": "Bellevue, Washington, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/1884947805883133/",
+    "age": "3d",
+    "is_internship": false
+  },
+  {
+    "id": 632374,
+    "company": "Agile Business Concepts",
+    "role": "Full Stack Application Developer - SME",
+    "location": "McLean, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://clearedjobs.net/job/full-stack-application-developer-sme-mclean-virginia-1973623",
     "age": "3d",
     "is_internship": false
   },
@@ -253,39 +319,6 @@
     "is_internship": false
   },
   {
-    "id": 630265,
-    "company": "David Sung Lee Corporation",
-    "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
-    "location": "Hoffman Estates, Illinois, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/David-Sung-Lee/Job/Web-Developer-or-Front-End-Developer-(HTML-CSS-Javascript)/-in-Hoffman-Estates,IL?jid=5922da1dca39a1a7",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 630277,
-    "company": "Meta",
-    "role": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
-    "location": "Bellevue, Washington, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1884947805883133/",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 632089,
-    "company": "PayPal",
-    "role": "Software Engineer, iOS",
-    "location": "New York City, New York, United States of America",
-    "source": "Workday",
-    "status": "not_applied",
-    "url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
     "id": 632371,
     "company": "David Sung Lee Corporation",
     "role": "Web Developer or Front End Developer (HTML / CSS / Javascript)",
@@ -297,46 +330,13 @@
     "is_internship": false
   },
   {
-    "id": 632374,
-    "company": "Agile Business Concepts",
-    "role": "Full Stack Application Developer - SME",
-    "location": "McLean, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://clearedjobs.net/job/full-stack-application-developer-sme-mclean-virginia-1973623",
-    "age": "3d",
-    "is_internship": false
-  },
-  {
-    "id": 632377,
-    "company": "Johns Hopkins University Applied Physics Laboratory LLC",
-    "role": "Defense Tech Software Engineering Intern \u2014 Mission Prototypes",
-    "location": "Laurel, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/johns-hopkins-university-applied-physics-laboratory-llc/laurel/defense-tech-software-engineering-intern-mission-prototypes-287769663/",
-    "age": "3d",
-    "is_internship": true
-  },
-  {
-    "id": 632379,
-    "company": "Johns Hopkins University Applied Physics Laboratory LLC",
-    "role": "Defense Tech Software Engineering Intern \u2014 Mission Prototypes",
-    "location": "Laurel, Maryland, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/johns-hopkins-university-applied-physics-laboratory-llc/laurel/defense-tech-software-engineering-intern-mission-prototypes-287769663/",
-    "age": "3d",
-    "is_internship": true
-  },
-  {
-    "id": 632384,
+    "id": 630280,
     "company": "Meta",
-    "role": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
-    "location": "Sunnyvale, California, USA",
+    "role": "Software Engineer (Technical Leadership) - Machine Learning",
+    "location": "Phoenix, Arizona, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/2476525999792397/",
+    "url": "https://metacareers.dejobs.org/9C1BAC8CE87D437FBE09D5D2848935CD25/",
     "age": "3d",
     "is_internship": false
   },
@@ -348,7 +348,7 @@
     "source": "Lever",
     "status": "not_applied",
     "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-    "age": "3d",
+    "age": "4d",
     "is_internship": true
   },
   {
@@ -396,13 +396,13 @@
     "is_internship": false
   },
   {
-    "id": 632366,
-    "company": "Albertsons Companies",
-    "role": "Front End Entry Level",
-    "location": "Maryland, USA",
+    "id": 630261,
+    "company": "Business Centric Technology",
+    "role": "Junior Full-Stack Developer",
+    "location": "Addison, Texas, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-03274100--techmap_us_eofd.fa.us6_807137",
+    "url": "https://www.linkedin.com/jobs/view/junior-full-stack-developer-at-business-centric-technology-4497572275",
     "age": "4d",
     "is_internship": false
   },
@@ -429,6 +429,61 @@
     "is_internship": true
   },
   {
+    "id": 632366,
+    "company": "Albertsons Companies",
+    "role": "Front End Entry Level",
+    "location": "Maryland, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://bebee.com/us/jobs/front-end-entry-level-albertsons-companies-03274100--techmap_us_eofd.fa.us6_807137",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 632370,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Bristow, Virginia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Bristow,VA?jid=3d5c6a4098373c78",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 630279,
+    "company": "Meta",
+    "role": "Software Engineer, Systems ML - Frameworks / Compilers / Kernels",
+    "location": "Menlo Park, California, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.metacareers.com/profile/job_details/1840012173969619/",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 632372,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Clifton Heights, Pennsylvania, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Clifton-Heights,PA?jid=ccac6dd2ad5280e6",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 630257,
+    "company": "StubHub",
+    "role": "Software Engineer I (New Grad) - Consumer Experience",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
     "id": 623957,
     "company": "BAE Systems",
     "role": "Cyber Security Software Developer Internship",
@@ -438,6 +493,28 @@
     "url": "https://jobs.baesystems.com/global/en/job/133623BR/Cyber-Security-Software-Developer-Internship",
     "age": "4d",
     "is_internship": true
+  },
+  {
+    "id": 630267,
+    "company": "Albertsons",
+    "role": "Front End Entry Level",
+    "location": "Clifton Heights, Pennsylvania, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Clifton-Heights,PA?jid=ccac6dd2ad5280e6",
+    "age": "4d",
+    "is_internship": false
+  },
+  {
+    "id": 632360,
+    "company": "StubHub",
+    "role": "Software Engineer I (New Grad) - Consumer Experience",
+    "location": "New York, New York, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038",
+    "age": "4d",
+    "is_internship": false
   },
   {
     "id": 630263,
@@ -462,90 +539,13 @@
     "is_internship": false
   },
   {
-    "id": 632360,
-    "company": "StubHub",
-    "role": "Software Engineer I (New Grad) - Consumer Experience",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 630261,
-    "company": "Business Centric Technology",
-    "role": "Junior Full-Stack Developer",
-    "location": "Addison, Texas, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.linkedin.com/jobs/view/junior-full-stack-developer-at-business-centric-technology-4497572275",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 632370,
-    "company": "Albertsons",
+    "id": 630264,
+    "company": "Albertsons Companies Inc",
     "role": "Front End Entry Level",
-    "location": "Bristow, Virginia, USA",
+    "location": "Sebec, Maine, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Bristow,VA?jid=3d5c6a4098373c78",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 630267,
-    "company": "Albertsons",
-    "role": "Front End Entry Level",
-    "location": "Clifton Heights, Pennsylvania, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Clifton-Heights,PA?jid=ccac6dd2ad5280e6",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 632372,
-    "company": "Albertsons",
-    "role": "Front End Entry Level",
-    "location": "Clifton Heights, Pennsylvania, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Clifton-Heights,PA?jid=ccac6dd2ad5280e6",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 630279,
-    "company": "Meta",
-    "role": "Software Engineer, Systems ML - Frameworks / Compilers / Kernels",
-    "location": "Menlo Park, California, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.metacareers.com/profile/job_details/1840012173969619/",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 630257,
-    "company": "StubHub",
-    "role": "Software Engineer I (New Grad) - Consumer Experience",
-    "location": "New York, New York, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038",
-    "age": "4d",
-    "is_internship": false
-  },
-  {
-    "id": 623955,
-    "company": "Leidos",
-    "role": "Site Reliability Engineer",
-    "location": "Arcola, Virginia, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://jobs.womenforhire.com/job/usa/arcola-va/site-reliability-engineer-674479/",
+    "url": "https://www.monster.com/job-openings/front-end-entry-level-me--8ba6f058-6879-4ff1-b7dd-0c0eca11c9b1",
     "age": "5d",
     "is_internship": false
   },
@@ -561,17 +561,6 @@
     "is_internship": true
   },
   {
-    "id": 630264,
-    "company": "Albertsons Companies Inc",
-    "role": "Front End Entry Level",
-    "location": "Sebec, Maine, USA",
-    "source": "JSearch",
-    "status": "not_applied",
-    "url": "https://www.monster.com/job-openings/front-end-entry-level-me--8ba6f058-6879-4ff1-b7dd-0c0eca11c9b1",
-    "age": "5d",
-    "is_internship": false
-  },
-  {
     "id": 630269,
     "company": "Leidos",
     "role": "Site Reliability Engineer",
@@ -583,24 +572,24 @@
     "is_internship": false
   },
   {
-    "id": 623958,
-    "company": "Palantir",
-    "role": "Defense Tech Software Engineer Intern \u2014 Mission-Critical Impact",
-    "location": "Washington, District of Columbia, USA",
+    "id": 623955,
+    "company": "Leidos",
+    "role": "Site Reliability Engineer",
+    "location": "Arcola, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://talents.vaia.com/companies/palantir/washington/defense-tech-software-engineer-intern-mission-critical-impact-287168802/",
-    "age": "6d",
-    "is_internship": true
+    "url": "https://jobs.womenforhire.com/job/usa/arcola-va/site-reliability-engineer-674479/",
+    "age": "5d",
+    "is_internship": false
   },
   {
-    "id": 623950,
-    "company": "Jobcase",
+    "id": 630268,
+    "company": "Safeway",
     "role": "Front End Entry Level",
-    "location": "Capeville, Virginia, USA",
+    "location": "Cheyenne, Wyoming, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.resume-library.com/job/269352764/front-end-entry-level",
+    "url": "https://www.indeed.com/viewjob?jk=4cd1ad2fb0ecab30",
     "age": "6d",
     "is_internship": false
   },
@@ -616,14 +605,25 @@
     "is_internship": false
   },
   {
-    "id": 630268,
-    "company": "Safeway",
+    "id": 623950,
+    "company": "Jobcase",
     "role": "Front End Entry Level",
-    "location": "Cheyenne, Wyoming, USA",
+    "location": "Capeville, Virginia, USA",
     "source": "JSearch",
     "status": "not_applied",
-    "url": "https://www.indeed.com/viewjob?jk=4cd1ad2fb0ecab30",
+    "url": "https://www.resume-library.com/job/269352764/front-end-entry-level",
     "age": "6d",
     "is_internship": false
+  },
+  {
+    "id": 623958,
+    "company": "Palantir",
+    "role": "Defense Tech Software Engineer Intern \u2014 Mission-Critical Impact",
+    "location": "Washington, District of Columbia, USA",
+    "source": "JSearch",
+    "status": "not_applied",
+    "url": "https://talents.vaia.com/companies/palantir/washington/defense-tech-software-engineer-intern-mission-critical-impact-287168802/",
+    "age": "6d",
+    "is_internship": true
   }
 ]
