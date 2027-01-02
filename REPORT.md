@@ -48,8 +48,8 @@
 | R3 Technology Inc | Jr Fullstack Developer (Domain: Govt) | Houston, Texas, USA | JSearch | not_applied | [Apply](https://www.linkedin.com/jobs/view/jr-fullstack-developer-domain-govt-at-r3-technology-inc-4505306887) | 4d |
 | Fervo Energy | Software Engineer, Enterprise Applications | Oakland, CA | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4570121009) | 4d |
 | Verkada | Backend Engineer - Intercom  | San Mateo, CA United States | Greenhouse | not_applied | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | 4d |
-| Albertsons | Front End Entry Level | Hidden Meadows, California, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/hidden-meadows-ca/front-end-entry-level-199383/) | 4d |
-| Safeway | Front End Entry Level | Virginia, USA | JSearch | not_applied | [Apply](https://www.simplyhired.com/job/lN0CpSxbnc79siYfC24PO6u8fujcdcfU4SKgAQYIJgqdBRfrazR4Yg) | 4d |
+| Albertsons | Front End Entry Level | Hidden Meadows, California, USA | JSearch | not_applied | [Apply](https://jobs.womenforhire.com/job/usa/hidden-meadows-ca/front-end-entry-level-199383/) | 5d |
+| Safeway | Front End Entry Level | Virginia, USA | JSearch | not_applied | [Apply](https://www.simplyhired.com/job/lN0CpSxbnc79siYfC24PO6u8fujcdcfU4SKgAQYIJgqdBRfrazR4Yg) | 5d |
 | Albertsons | Front End Entry Level | Bristow, Virginia, USA | JSearch | not_applied | [Apply](https://www.ziprecruiter.com/c/Albertsons/Job/Front-End-Entry-Level/-in-Bristow,VA?jid=3d5c6a4098373c78) | 5d |
 | Meta | Software Engineer, Systems ML - Frameworks / Compilers / Kernels | Menlo Park, California, USA | JSearch | not_applied | [Apply](https://www.metacareers.com/profile/job_details/1840012173969619/) | 5d |
 | StubHub | Software Engineer I (New Grad) - Consumer Experience | New York, New York, USA | JSearch | not_applied | [Apply](https://www.theladders.com/job/software-engineer-i-new-grad-consumer-experience-stubhub-new-york-ny_89728038) | 5d |
